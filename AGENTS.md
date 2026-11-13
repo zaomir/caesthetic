@@ -94,7 +94,9 @@ This repository is the **Cursor Agents** surface for CAESTHETIC.
 
 When a task involves creating, redesigning, reviewing, auditing, or optimizing websites, landing pages, marketing funnels, or public web surfaces:
 1. **Mandatory SSOT Authority:** Read `docs/ssot/WEBSITE_STUDIO_STANDARD.md` and `docs/ssot/IMPECCABLE_WEBSITE_AGENT_STANDARD.md`.
-2. **Step 0 — Competitor Ad Spy:** Never design from scratch. Run `python3 scripts/spy_landing.py "<niche>" "<GEO>"` to scrape and deconstruct competitor funnels running $\ge 30–60$ days in Meta Ads Library.
+2. **Step 0 — Founder Intake & Competitor Ad Spy:**
+   - **Founder Intake Interview:** Run the mandatory 7-question interview with the founder (§4.2) to establish the Hero offer, ICP/JTBD, top customer fears, proof inventory, Tripwire, calculator economics, and anti-attributes (pre-fill with known facts from repo).
+   - **Competitor Intelligence:** Run `python3 scripts/spy_landing.py "<niche>" "<GEO>"` to scrape and deconstruct competitor funnels running $\ge 30–60$ days in Meta Ads Library before designing from scratch.
 3. **Persuasion Architecture:** Implement the 7-block Aesthetic Direct-Response structure:
    - Hero with instant reactive switcher (dosage/plan) + trust badges;
    - Product physics & fear removal;

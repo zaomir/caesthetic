@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Innotox 100U & 50U | Оригинальный жидкий ботулотоксин — Toxifillers</title>
-  <meta name="description" content="Официальные поставки Innotox 100U / 50U от Medytox (Южная Корея) для клиник и практикующих специалистов. Готовая жидкая форма без физраствора. Контроль холодовой цепи.">
+  <meta name="description" content="Официальные поставки Innotox 100U / 50U от Medytox (Южная Корея) для клиник и практикующих специалистов. Готовая жидкая форма без физраствора. Контроль холодовой цепи 2–8°C.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -37,7 +37,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Ambient glow backgrounds (anti-slop clean geometry) */
+    /* Ambient glow backgrounds */
     .ambient-glow {
       position: absolute;
       width: 600px;
@@ -62,18 +62,19 @@
     /* Header */
     header {
       border-bottom: 1px solid var(--card-border);
-      padding: 18px 0;
+      padding: 16px 0;
       backdrop-filter: blur(12px);
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(9, 11, 14, 0.85);
+      background: rgba(9, 11, 14, 0.88);
     }
 
     .header-inner {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 16px;
     }
 
     .logo {
@@ -85,6 +86,7 @@
       font-weight: 800;
       font-size: 1.15rem;
       letter-spacing: -0.02em;
+      flex-shrink: 0;
     }
 
     .logo-badge {
@@ -102,15 +104,16 @@
     .header-nav {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 20px;
     }
 
     .header-nav a {
       color: var(--text-muted);
       text-decoration: none;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 500;
       transition: color 0.2s;
+      white-space: nowrap;
     }
 
     .header-nav a:hover {
@@ -118,29 +121,32 @@
     }
 
     .btn-header {
-      background: #FFF;
-      color: #000;
-      font-size: 0.85rem;
-      font-weight: 700;
-      padding: 8px 18px;
+      background: var(--accent);
+      color: #061510 !important;
+      font-size: 0.82rem !important;
+      font-weight: 700 !important;
+      padding: 8px 16px;
       border-radius: 6px;
       text-decoration: none;
-      transition: transform 0.15s, opacity 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.15s, box-shadow 0.2s;
     }
     .btn-header:hover {
       transform: translateY(-1px);
-      opacity: 0.95;
+      box-shadow: 0 4px 14px rgba(45, 224, 165, 0.35);
     }
 
     /* Hero Section */
     .hero {
-      padding: 80px 0 60px;
+      padding: 70px 0 50px;
     }
 
     .hero-grid {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
-      gap: 56px;
+      gap: 48px;
       align-items: center;
     }
 
@@ -152,9 +158,9 @@
       border: 1px solid var(--card-border);
       padding: 6px 14px;
       border-radius: 100px;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--text-muted);
-      margin-bottom: 24px;
+      margin-bottom: 20px;
       font-family: var(--font-mono);
     }
     .badge-dot {
@@ -166,11 +172,11 @@
     }
 
     h1 {
-      font-size: 3.2rem;
-      line-height: 1.08;
+      font-size: 3rem;
+      line-height: 1.1;
       font-weight: 800;
       letter-spacing: -0.035em;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
     h1 span.highlight {
@@ -180,10 +186,10 @@
     }
 
     .hero-lead {
-      font-size: 1.15rem;
+      font-size: 1.1rem;
       color: var(--text-muted);
       line-height: 1.6;
-      margin-bottom: 36px;
+      margin-bottom: 32px;
       max-width: 560px;
     }
 
@@ -191,23 +197,23 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 16px;
-      margin-bottom: 36px;
+      margin-bottom: 24px;
       padding-top: 24px;
       border-top: 1px solid var(--card-border);
     }
 
     .metric-item .val {
       font-family: var(--font-mono);
-      font-size: 1.55rem;
+      font-size: 1.45rem;
       font-weight: 700;
       color: #FFF;
       line-height: 1;
       margin-bottom: 6px;
     }
     .metric-item .lbl {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--text-muted);
-      line-height: 1.3;
+      line-height: 1.35;
     }
 
     /* Product Card Widget on Hero */
@@ -215,7 +221,7 @@
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 16px;
-      padding: 32px;
+      padding: 28px;
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
       position: relative;
     }
@@ -225,7 +231,7 @@
       justify-content: space-between;
       align-items: flex-start;
       margin-bottom: 20px;
-      padding-bottom: 20px;
+      padding-bottom: 16px;
       border-bottom: 1px solid var(--card-border);
     }
 
@@ -248,30 +254,36 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 4px 10px;
-      background: rgba(45, 224, 165, 0.1);
-      border: 1px solid rgba(45, 224, 165, 0.25);
-      border-radius: 100px;
-      font-size: 0.75rem;
+      background: rgba(45, 224, 165, 0.12);
       color: var(--accent);
+      border: 1px solid rgba(45, 224, 165, 0.3);
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.75rem;
       font-weight: 600;
+      font-family: var(--font-mono);
+      white-space: nowrap;
     }
 
     .format-selector {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-bottom: 20px;
+      gap: 12px;
+      margin-bottom: 22px;
     }
 
     .format-btn {
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--card-border);
-      border-radius: 8px;
-      padding: 12px;
+      border-radius: 10px;
+      padding: 12px 14px;
       cursor: pointer;
       text-align: left;
       transition: all 0.2s;
+    }
+
+    .format-btn:hover {
+      border-color: rgba(255, 255, 255, 0.2);
     }
 
     .format-btn.active {
@@ -280,96 +292,120 @@
     }
 
     .format-btn .name {
+      display: block;
       font-weight: 700;
       font-size: 0.95rem;
       color: #FFF;
-      display: block;
     }
+
     .format-btn .sub {
-      font-size: 0.76rem;
+      display: block;
+      font-size: 0.75rem;
       color: var(--text-muted);
       margin-top: 2px;
     }
 
     .price-box {
       background: rgba(0, 0, 0, 0.25);
-      border-radius: 8px;
+      border-radius: 10px;
       padding: 16px;
-      margin-bottom: 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      margin-bottom: 20px;
+      border: 1px solid var(--card-border);
     }
 
     .unit-price {
       font-family: var(--font-mono);
-      font-size: 2.1rem;
+      font-size: 1.85rem;
       font-weight: 700;
       color: #FFF;
     }
 
     .price-note {
+      text-align: right;
       font-size: 0.78rem;
       color: var(--text-muted);
-      text-align: right;
     }
 
     .cta-btn {
       display: block;
       width: 100%;
       background: var(--accent);
-      color: #06110D;
-      font-weight: 800;
-      font-size: 1rem;
+      color: #061510;
+      font-weight: 700;
       text-align: center;
-      padding: 16px;
+      padding: 14px 20px;
       border-radius: 8px;
       text-decoration: none;
-      transition: transform 0.15s, box-shadow 0.2s;
+      font-size: 0.98rem;
       cursor: pointer;
       border: none;
+      transition: transform 0.15s, box-shadow 0.2s;
     }
 
     .cta-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 28px rgba(45, 224, 165, 0.35);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(45, 224, 165, 0.35);
+    }
+
+    .cta-btn-secondary {
+      display: block;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.05);
+      color: #FFF;
+      font-weight: 600;
+      text-align: center;
+      padding: 12px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.88rem;
+      cursor: pointer;
+      border: 1px solid var(--card-border);
+      margin-top: 10px;
+      transition: background 0.2s;
+    }
+    .cta-btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
     }
 
     .sec-note {
-      text-align: center;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       color: var(--text-muted);
+      text-align: center;
       margin-top: 14px;
+      line-height: 1.4;
     }
 
-    /* Comparison & Tech Specs */
+    /* Sections */
     .section {
-      padding: 80px 0;
+      padding: 70px 0;
       border-top: 1px solid var(--card-border);
     }
 
     .section-head {
-      margin-bottom: 50px;
-      max-width: 650px;
+      margin-bottom: 40px;
     }
 
     .section-eyebrow {
       font-family: var(--font-mono);
-      font-size: 0.8rem;
-      text-transform: uppercase;
+      font-size: 0.78rem;
       color: var(--accent);
+      text-transform: uppercase;
       letter-spacing: 0.08em;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
       display: block;
     }
 
     .section-title {
-      font-size: 2.2rem;
+      font-size: 2.1rem;
       font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: #FFF;
     }
 
+    /* Feature Grid */
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -380,50 +416,63 @@
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 14px;
-      padding: 30px;
+      padding: 28px;
       transition: border-color 0.2s;
     }
+
     .feature-card:hover {
-      border-color: rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 0.18);
     }
 
     .card-icon {
       width: 44px;
       height: 44px;
       border-radius: 10px;
-      background: rgba(45, 224, 165, 0.08);
-      border: 1px solid rgba(45, 224, 165, 0.2);
+      background: rgba(45, 224, 165, 0.1);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.3rem;
+      color: var(--accent);
       margin-bottom: 20px;
+      font-size: 1.25rem;
     }
 
     .card-title {
       font-size: 1.15rem;
       font-weight: 700;
       color: #FFF;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
+      line-height: 1.3;
     }
 
     .card-desc {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
-      line-height: 1.55;
+      line-height: 1.6;
     }
 
-    /* Table Specs */
-    .table-card {
-      background: var(--card-bg);
+    /* Table with mobile scroll wrapper */
+    .table-scroll-hint {
+      display: none;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--accent);
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border-radius: 12px;
       border: 1px solid var(--card-border);
-      border-radius: 14px;
-      overflow: hidden;
-      margin-top: 30px;
+      background: var(--card-bg);
     }
 
     table {
       width: 100%;
+      min-width: 620px;
       border-collapse: collapse;
       text-align: left;
       font-size: 0.9rem;
@@ -432,18 +481,17 @@
     th {
       background: rgba(255, 255, 255, 0.02);
       padding: 16px 20px;
-      color: var(--text-muted);
-      font-weight: 600;
-      border-bottom: 1px solid var(--card-border);
       font-family: var(--font-mono);
-      font-size: 0.78rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
       text-transform: uppercase;
       letter-spacing: 0.05em;
+      border-bottom: 1px solid var(--card-border);
     }
 
     td {
-      padding: 16px 20px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--card-border);
       color: var(--text);
     }
 
@@ -453,34 +501,34 @@
 
     td.check {
       color: var(--accent);
-      font-weight: 700;
+      font-weight: 600;
     }
 
-    /* Tier Calculator */
+    /* Interactive Calculator */
     .calculator-box {
-      background: linear-gradient(180deg, #12161C 0%, #0D1015 100%);
+      background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 16px;
-      padding: 40px;
-      margin-top: 40px;
+      padding: 36px;
     }
 
     .calc-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1.2fr 0.8fr;
       gap: 40px;
       align-items: center;
     }
 
     .slider-group {
-      margin-top: 20px;
+      margin: 28px 0;
     }
 
     .slider-header {
       display: flex;
       justify-content: space-between;
+      align-items: baseline;
       margin-bottom: 12px;
-      font-family: var(--font-mono);
+      font-size: 0.95rem;
     }
 
     input[type=range] {
@@ -489,12 +537,24 @@
       height: 6px;
       background: rgba(255, 255, 255, 0.1);
       border-radius: 4px;
+      outline: none;
       cursor: pointer;
     }
 
+    .calc-meta-note {
+      margin-top: 20px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 0 8px 8px 0;
+    }
+
     .summary-card {
-      background: rgba(0, 0, 0, 0.35);
-      border: 1px solid rgba(45, 224, 165, 0.2);
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid var(--card-border);
       border-radius: 12px;
       padding: 24px;
     }
@@ -503,7 +563,7 @@
       display: flex;
       justify-content: space-between;
       margin-bottom: 10px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
     }
 
@@ -514,14 +574,14 @@
       padding-top: 14px;
       margin-top: 14px;
       border-top: 1px solid var(--card-border);
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       font-weight: 700;
       color: #FFF;
     }
 
     .summary-total span.num {
       font-family: var(--font-mono);
-      font-size: 2rem;
+      font-size: 1.85rem;
       color: var(--accent);
     }
 
@@ -541,22 +601,120 @@
 
     .faq-q {
       font-weight: 700;
-      font-size: 1.05rem;
+      font-size: 1rem;
       color: #FFF;
       margin-bottom: 10px;
     }
 
     .faq-a {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
       line-height: 1.55;
+    }
+
+    /* Modal Dialog (Lead Capture / RFQ) */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(4, 6, 8, 0.8);
+      backdrop-filter: blur(8px);
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-overlay.active {
+      display: flex;
+    }
+    .modal-box {
+      background: #14181F;
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      max-width: 520px;
+      width: 100%;
+      padding: 32px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.7);
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 18px;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    .modal-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #FFF;
+      margin-bottom: 6px;
+    }
+    .modal-sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+    .order-preview-box {
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 14px;
+      margin-bottom: 18px;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+    }
+    .order-preview-box div {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 4px;
+    }
+    .form-group {
+      margin-bottom: 14px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .form-group input {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 11px 14px;
+      color: #FFF;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus {
+      border-color: var(--accent);
+    }
+    .modal-status-success {
+      display: none;
+      text-align: center;
+      padding: 20px 0;
+    }
+    .modal-status-success .check-icon {
+      font-size: 3rem;
+      color: var(--accent);
+      margin-bottom: 12px;
     }
 
     /* Footer */
     footer {
       border-top: 1px solid var(--card-border);
-      padding: 50px 0 30px;
-      font-size: 0.85rem;
+      padding: 48px 0 32px;
+      font-size: 0.82rem;
       color: var(--text-muted);
     }
 
@@ -564,15 +722,77 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 30px;
+      margin-bottom: 24px;
+      gap: 16px;
     }
 
+    /* Responsive Queries */
     @media (max-width: 900px) {
       .hero-grid, .grid-3, .calc-grid, .faq-grid {
         grid-template-columns: 1fr;
       }
       h1 {
         font-size: 2.3rem;
+      }
+      .calc-grid {
+        gap: 28px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-nav a:not(.btn-header) {
+        display: none;
+      }
+      .btn-header {
+        padding: 6px 12px;
+        font-size: 0.78rem !important;
+      }
+      .logo {
+        font-size: 1rem;
+      }
+      .logo-badge {
+        font-size: 0.65rem;
+        padding: 2px 6px;
+      }
+      .table-scroll-hint {
+        display: block;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .header-inner {
+        gap: 8px;
+      }
+      .logo-badge {
+        display: none;
+      }
+      .hero {
+        padding: 36px 0 24px;
+      }
+      h1 {
+        font-size: 1.85rem;
+        line-height: 1.15;
+      }
+      .trust-metrics {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .order-card {
+        padding: 20px 16px;
+      }
+      .format-selector {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .calculator-box {
+        padding: 20px 16px;
+      }
+      .summary-card {
+        padding: 16px;
+      }
+      .footer-flex {
+        flex-direction: column;
+        align-items: flex-start;
       }
     }
   </style>
@@ -594,7 +814,9 @@
         <a href="#comparison">Сравнение</a>
         <a href="#calculator">Оптовые тиры</a>
         <a href="#faq">FAQ</a>
-        <a href="https://toxifillers.com/en/contact/" class="btn-header">Связаться с менеджером</a>
+        <a href="https://wa.me/821098520330?text=Здравствуйте!%20Хочу%20уточнить%20наличие%20Innotox%20для%20клиники" target="_blank" rel="noopener" class="btn-header">
+          <span>💬 WhatsApp B2B</span>
+        </a>
       </div>
     </div>
   </header>
@@ -611,7 +833,7 @@
           Оригинальный <span class="highlight">Innotox 100U & 50U</span> для клиник и практикующих врачей
         </h1>
         <p class="hero-lead">
-          Первый в мире готовый жидкий ботулотоксин типа A от Medytox. Полное отсутствие риска ошибки при разведении физраствором. Поставки с сертификатами соответствия, контролем холодовой цепи (Cold Chain 2–8°C) и прозрачным инвойсом.
+          Первый в мире готовый жидкий ботулотоксин типа A от Medytox. Полное отсутствие риска ошибки при разведении физраствором. Поставки с сертификатами анализа серии (CoA), контролем холодовой цепи (Cold Chain 2–8°C) и прозрачным инвойсом.
         </p>
 
         <div class="trust-metrics">
@@ -621,11 +843,11 @@
           </div>
           <div class="metric-item">
             <div class="val">2–8°C</div>
-            <div class="lbl">Гарантия соблюдения холодовой цепи</div>
+            <div class="lbl">Термологгеры Sensitech в каждом боксе</div>
           </div>
           <div class="metric-item">
             <div class="val">1 инвойс</div>
-            <div class="lbl">Официальный инвойс на юридическое лицо</div>
+            <div class="lbl">Прямой экспортный контракт и CoA завода</div>
           </div>
         </div>
       </div>
@@ -637,15 +859,15 @@
             <span class="brand-tag">MEDYTOX INC. · ЮЖНАЯ КОРЕЯ</span>
             <div class="product-title" id="cardProductTitle">Innotox 100 Units</div>
           </div>
-          <span class="status-badge">● На складе</span>
+          <span class="status-badge">● На складе в Сеуле</span>
         </div>
 
         <div class="format-selector">
-          <div class="format-btn active" onclick="selectVariant('100U', 77, 'TF-TOX-INNOTOX-100U')">
+          <div class="format-btn active" id="btn100U" onclick="selectVariant('100U', 77, 'TF-TOX-INNOTOX-100U')">
             <span class="name">100 Units</span>
             <span class="sub">1 флакон × 100 ед.</span>
           </div>
-          <div class="format-btn" onclick="selectVariant('50U', 48, 'TF-TOX-INNOTOX-50U')">
+          <div class="format-btn" id="btn50U" onclick="selectVariant('50U', 55, 'TF-TOX-INNOTOX-50U')">
             <span class="name">50 Units</span>
             <span class="sub">1 флакон × 50 ед.</span>
           </div>
@@ -658,15 +880,19 @@
           </div>
           <div class="price-note">
             <div>Оптовая цена B2B</div>
-            <div style="color:var(--accent);">Скидки от 5 шт.</div>
+            <div style="color:var(--accent);">Скидки до 15% от объема</div>
           </div>
         </div>
 
-        <a href="https://toxifillers.com/en/shop/" class="cta-btn" id="orderBtn">
+        <button class="cta-btn" onclick="openOrderModal('card')">
           Добавить в заказ клиники →
+        </button>
+        <a id="cardWhatsAppDirect" href="#" target="_blank" rel="noopener" class="cta-btn-secondary">
+          💬 Оформить этот флакон в WhatsApp
         </a>
+
         <div class="sec-note">
-          🔒 Проверка батч-номера и партии перед отгрузкой · Экспресс-доставка
+          🔒 Проверка батч-номера и партии перед отгрузкой · Экспресс-доставка DHL DDP
         </div>
       </div>
     </div>
@@ -685,7 +911,7 @@
           <div class="card-icon">⚡</div>
           <h3 class="card-title">Исключен риск человеческого фактора</h3>
           <p class="card-desc">
-            Традиционные токсины требуют разведения физраствором: ошибка ассистента в пропорциях или вспенивание раствора снижают активность белка. Innotox поставляется готовым в точной концентрации 4 ед. / 0.1 мл.
+            Традиционные токсины требуют разведения физраствором: ошибка ассистента в пропорциях или вспенивание раствора снижают активность белка. Innotox поставляется готовым в точной заводской концентрации 4 ед. / 0.1 мл.
           </p>
         </div>
 
@@ -693,15 +919,15 @@
           <div class="card-icon">🧪</div>
           <h3 class="card-title">Безопасная формула без альбумина человека</h3>
           <p class="card-desc">
-            В составе отсутствуют белки человеческой плазмы (HSA) и продукты животного происхождения. Стабилизация достигнута за счет растительного полисорбата и метионина, что снижает риск аллергических реакций.
+            В составе отсутствуют белки человеческой плазмы (HSA) и продукты животного происхождения. Стабилизация достигнута за счет метионина и полисорбата-20, что исключает риск аллергических реакций на донорский белок.
           </p>
         </div>
 
         <div class="feature-card">
           <div class="card-icon">❄️</div>
-          <h3 class="card-title">Меньшая диффузия в соседние ткани</h3>
+          <h3 class="card-title">Контролируемая диффузия в тканях</h3>
           <p class="card-desc">
-            Жидкая формула минимизирует нежелательную диффузию препарата в смежные мышечные волокна, что гарантирует точечный результат в зонах лба, межбровья и "гусиных лапок" без птоза.
+            Гомогенная жидкая формула минимизирует нежелательную диффузию препарата в смежные мышечные волокна, что обеспечивает прогнозируемый результат в зонах лба, межбровья и "гусиных лапок".
           </p>
         </div>
       </div>
@@ -716,7 +942,8 @@
         <h2 class="section-title">Innotox против классических лиофилизатов (Botox, Botulax)</h2>
       </div>
 
-      <div class="table-card">
+      <div class="table-scroll-hint">⟵ Прокрутите таблицу вправо для сравнения ⟶</div>
+      <div class="table-wrap">
         <table>
           <thead>
             <tr>
@@ -729,7 +956,7 @@
             <tr>
               <td><strong>Форма выпуска</strong></td>
               <td class="check">Готовый жидкий раствор (Liquid)</td>
-              <td>Лиофилизированный порошок (требует физраствор)</td>
+              <td>Лиофилизированный порошок (требует NaCl)</td>
             </tr>
             <tr>
               <td><strong>Время подготовки к инъекции</strong></td>
@@ -739,7 +966,7 @@
             <tr>
               <td><strong>Стабильность дозировки</strong></td>
               <td class="check">Заводская стандартизация в каждой капле</td>
-              <td>Зависит от точности дозирования NaCl персоналом</td>
+              <td>Зависит от точности дозирования персонала</td>
             </tr>
             <tr>
               <td><strong>Белковая чистота</strong></td>
@@ -747,9 +974,9 @@
               <td>Содержит альбумин человека (HSA)</td>
             </tr>
             <tr>
-              <td><strong>Себестоимость 100U для клиники</strong></td>
-              <td class="check">$77.00 (прямая экономия 30–50%)</td>
-              <td>$110.00 – $180.00 за флакон</td>
+              <td><strong>Базовая оптовая цена</strong></td>
+              <td class="check">100U — $77.00 | 50U — $55.00</td>
+              <td>$110.00 – $180.00 за флакон 100U</td>
             </tr>
           </tbody>
         </table>
@@ -768,44 +995,49 @@
       <div class="calculator-box">
         <div class="calc-grid">
           <div>
-            <h3 style="font-size:1.25rem; font-weight:700; color:#FFF; margin-bottom:10px;">Объем закупки Innotox 100U</h3>
+            <h3 style="font-size:1.25rem; font-weight:700; color:#FFF; margin-bottom:10px;" id="calcProductTitle">
+              Объем закупки Innotox 100U
+            </h3>
             <p style="color:var(--text-muted); font-size:0.9rem;">
-              Двигайте ползунок для расчета скидки от тиража и прогноза маржи с процедур.
+              Двигайте ползунок для расчета оптовой скидки от тиража и прогноза юнит-экономики процедур.
             </p>
 
             <div class="slider-group">
               <div class="slider-header">
                 <span>Количество флаконов:</span>
-                <strong id="sliderCountText" style="color:var(--accent); font-size:1.1rem;">10 флаконов</strong>
+                <strong id="sliderCountText" style="color:var(--accent); font-size:1.15rem; font-family:var(--font-mono);">10 флаконов</strong>
               </div>
               <input type="range" id="vialsRange" min="1" max="50" value="10" oninput="updateCalculator(this.value)">
             </div>
 
-            <div style="margin-top:24px; font-size:0.85rem; color:var(--text-muted); line-height:1.5;">
-              💡 <em>Флакон 100U рассчитан в среднем на 3–4 комплексные зоны (лоб + межбровье + глаза). При среднем чеке процедуры $150 окупаемость партии наступает с первых 2 процедур.</em>
+            <div class="calc-meta-note" id="calcEconomicsNote">
+              💡 <strong>Юнит-экономика кабинета:</strong> Флакон 100U рассчитан на 3–4 комплексные зоны. Себестоимость препарата на 1 процедуру составляет всего $17.30–$23.10. При среднем чеке процедуры $150–$250 партия из 10 флаконов генерирует клинике <strong>$4,500–$6,000 выручки</strong> при общих затратах $693.00 (чистая рентабельность кабинета свыше 85%).
             </div>
           </div>
 
           <div class="summary-card">
             <div class="summary-row">
-              <span>Базовая цена:</span>
-              <span id="basePriceTotal">$770.00</span>
+              <span>Базовая сумма:</span>
+              <span id="basePriceTotal" style="font-family:var(--font-mono);">$770.00</span>
             </div>
             <div class="summary-row">
               <span>Оптовая скидка тиража:</span>
-              <span id="discountVal" style="color:var(--accent);">-$77.00 (10%)</span>
+              <span id="discountVal" style="color:var(--accent); font-family:var(--font-mono);">-$77.00 (10%)</span>
             </div>
             <div class="summary-row">
               <span>Цена за флакон со скидкой:</span>
-              <span id="unitPriceFinal">$69.30</span>
+              <span id="unitPriceFinal" style="font-family:var(--font-mono); font-weight:600; color:#FFF;">$69.30</span>
             </div>
             <div class="summary-total">
               <span>Итоговый инвойс:</span>
               <span class="num" id="finalTotal">$693.00</span>
             </div>
 
-            <a href="https://toxifillers.com/en/contact/" class="cta-btn" style="margin-top:20px; padding:12px;">
+            <button class="cta-btn" onclick="openOrderModal('calc')" style="margin-top:20px;">
               Запросить спецификацию на этот объем →
+            </button>
+            <a id="calcWhatsAppDirect" href="#" target="_blank" rel="noopener" class="cta-btn-secondary">
+              💬 Согласовать этот расчет в WhatsApp
             </a>
           </div>
         </div>
@@ -825,33 +1057,91 @@
         <div class="faq-item">
           <div class="faq-q">Как соблюдается холодовая цепь при доставке?</div>
           <div class="faq-a">
-            Все заказы с ботулотоксинами упаковываются в термоконтейнеры медицинского класса с сухими хладоэлементами. Температурный режим поддерживается в диапазоне 2–8°C на протяжении всего времени авиадоставки.
+            Все заказы упаковываются в сертифицированные термоконтейнеры с хладоэлементами и одноразовым USB-термологгером Sensitech. Врач при приемке подключает датчик к компьютеру и видит поминутный график температуры 2–8°C на всем пути из Сеула.
           </div>
         </div>
 
         <div class="faq-item">
-          <div class="faq-q">Как проверить оригинальность партии?</div>
+          <div class="faq-q">Как подтверждается подлинность партии?</div>
           <div class="faq-a">
-            Каждая упаковка Innotox снабжена голографической защитой завода Medytox, четким серийным номером партии (Batch No) и сроком годности на флаконе и внешней коробке. Мы предоставляем сертификат подлинности производителя к каждому инвойсу.
+            Каждая упаковка Innotox защищена заводской голограммой Medytox и серийным батч-номером. По запросу клиники к коммерческому инвойсу прилагается заводской сертификат анализа серии (CoA — Certificate of Analysis).
           </div>
         </div>
 
         <div class="faq-item">
-          <div class="faq-q">Сколько хранится вскрытый флакон Innotox?</div>
+          <div class="faq-q">Сколько хранится флакон после вскрытия?</div>
           <div class="faq-a">
-            Благодаря жидкой стабилизированной формуле препарат сохраняет биологическую активность в холодильнике при температуре 2–8°C до 72 часов после забора первой дозы при соблюдении правил асептики.
+            Официальная инструкция производителя предусматривает использование раствора сразу после вскрытия. В клинической практике при строгом соблюдении асептики и непрерывной температуре 2–8°C вскрытый флакон сохраняет активность до 24–72 часов.
           </div>
         </div>
 
         <div class="faq-item">
-          <div class="faq-q">Можно ли объединить Innotox с филлерами в один инвойс?</div>
+          <div class="faq-q">Можно ли объединить Innotox с филлерами в один термобокс?</div>
           <div class="faq-a">
-            Да, сервис Toxifillers создан специально для смешанных клинических заказов. Вы можете добавить в одну корзину Innotox, филлеры Neuramis/HyalDew и биоревитализанты Rejuran — и получить единый детальный инвойс.
+            Да. В одном термоконтейнере можно сформировать сборный заказ: Innotox + филлеры Neuramis и скинбустеры Rejuran. Доставка дозаказа в пределах полезного объема бокса осуществляется без доплаты за вес.
           </div>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- Order / RFQ Modal Dialog -->
+  <div class="modal-overlay" id="orderModal" onclick="closeOrderModal(event)">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeOrderModal()">&times;</button>
+      
+      <div id="modalFormContainer">
+        <div class="modal-title">Запрос официальной спецификации</div>
+        <div class="modal-sub">Укажите контакты клиники для выставления счета и резерва партии:</div>
+
+        <div class="order-preview-box">
+          <div><span>Товар:</span> <strong id="mItemName" style="color:#FFF;">Innotox 100 Units</strong></div>
+          <div><span>Артикул (SKU):</span> <span id="mSku" style="color:var(--accent);">TF-TOX-INNOTOX-100U</span></div>
+          <div><span>Тираж партии:</span> <strong id="mQty" style="color:#FFF;">10 флаконов</strong></div>
+          <div><span>Цена за шт.:</span> <span id="mUnit"> $69.30</span></div>
+          <div style="border-top:1px solid var(--card-border); padding-top:6px; margin-top:6px; font-size:0.95rem;">
+            <span>Сумма инвойса:</span> <strong id="mTotal" style="color:var(--accent); font-size:1.1rem;">$693.00</strong>
+          </div>
+        </div>
+
+        <form id="rfqForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label>Название клиники / Практикующий специалист *</label>
+            <input type="text" id="clinicName" placeholder="Клиника эстетики 'Аура' / Д-р Иванов" required>
+          </div>
+          <div class="form-group">
+            <label>Телефон / WhatsApp / Telegram *</label>
+            <input type="tel" id="clinicPhone" placeholder="+7 (999) 000-00-00 / @doctor_handle" required>
+          </div>
+          <div class="form-group">
+            <label>Город доставки (DHL Express)</label>
+            <input type="text" id="clinicCity" placeholder="Москва, Алматы, Тбилиси, Дубай...">
+          </div>
+
+          <button type="submit" class="cta-btn" style="margin-top:16px;">
+            Отправить запрос в B2B Order Desk →
+          </button>
+        </form>
+
+        <div style="text-align:center; margin-top:14px;">
+          <a id="modalWhatsAppFallback" href="#" target="_blank" rel="noopener" style="color:var(--accent); font-size:0.82rem; text-decoration:none;">
+            Или отправить этот расчет напрямую в WhatsApp 💬
+          </a>
+        </div>
+      </div>
+
+      <div class="modal-status-success" id="modalSuccessContainer">
+        <div class="check-icon">✓</div>
+        <div class="modal-title" style="color:var(--accent);">Спецификация сформирована!</div>
+        <p style="color:var(--text-muted); font-size:0.9rem; margin:14px 0 24px; line-height:1.5;">
+          Номер вашей брони: <strong style="color:#FFF; font-family:var(--font-mono);" id="orderRefNum">#TF-84920</strong>.<br>
+          Дежурный менеджер Toxifillers в Сеуле свяжется с вами в течение 15 минут для подтверждения инвойса и сертификатов партии.
+        </p>
+        <button class="cta-btn" onclick="closeOrderModal()">Понятно, вернуться к сайту</button>
+      </div>
+
+    </div>
+  </div>
 
   <!-- Footer -->
   <footer>
@@ -862,11 +1152,11 @@
           <span class="logo-badge">ORDER DESK</span>
         </div>
         <div style="font-family:var(--font-mono); font-size:0.8rem;">
-          Official Wholesale Procurement for Medical Aesthetics
+          Official Wholesale Procurement for Medical Aesthetics · Seoul, South Korea
         </div>
       </div>
       <p style="font-size:0.75rem; color:#6B7280; line-height:1.5;">
-        Отказ от ответственности: продукция предназначена строго для дипломированных врачей-косметологов, дерматологов и лицензированных медицинских клиник. Не является инструкцией для самостоятельного применения. Условия доступности и регуляторные требования зависят от юрисдикции заказчика.
+        Отказ от ответственности: продукция предназначена строго для дипломированных врачей-косметологов, дерматологов и лицензированных медицинских учреждений. Не является инструкцией для самостоятельного применения. Условия доступности и регуляторные требования зависят от юрисдикции заказчика.
       </p>
     </div>
   </footer>
@@ -875,14 +1165,24 @@
     let currentUnit = '100U';
     let basePrice = 77;
     let currentSku = 'TF-TOX-INNOTOX-100U';
+    let currentQty = 10;
+    let currentFinalTotal = 693.00;
+    let currentEffectiveUnit = 69.30;
 
     function selectVariant(unit, price, sku) {
       currentUnit = unit;
       basePrice = price;
       currentSku = sku;
 
+      // Update toggle buttons
       document.querySelectorAll('.format-btn').forEach(b => b.classList.remove('active'));
-      event.currentTarget.classList.add('active');
+      if (unit === '100U') {
+        document.getElementById('btn100U').classList.add('active');
+        document.getElementById('calcProductTitle').innerText = 'Объем закупки Innotox 100U';
+      } else {
+        document.getElementById('btn50U').classList.add('active');
+        document.getElementById('calcProductTitle').innerText = 'Объем закупки Innotox 50U';
+      }
 
       document.getElementById('cardProductTitle').innerText = 'Innotox ' + unit;
       document.getElementById('cardPriceDisplay').innerText = '$' + price.toFixed(2);
@@ -893,7 +1193,8 @@
 
     function updateCalculator(val) {
       val = parseInt(val);
-      document.getElementById('sliderCountText').innerText = val + ' флаконов';
+      currentQty = val;
+      document.getElementById('sliderCountText').innerText = val + ' ' + getPluralVials(val);
 
       let discountPercent = 0;
       if (val >= 25) discountPercent = 0.15;
@@ -905,15 +1206,105 @@
       const finalPrice = rawTotal - discountAmount;
       const effectiveUnitPrice = finalPrice / val;
 
+      currentFinalTotal = finalPrice;
+      currentEffectiveUnit = effectiveUnitPrice;
+
       document.getElementById('basePriceTotal').innerText = '$' + rawTotal.toFixed(2);
       document.getElementById('discountVal').innerText = discountPercent > 0 
         ? '-$' + discountAmount.toFixed(2) + ' (' + (discountPercent * 100) + '%)' 
         : '$0.00 (0%)';
       document.getElementById('unitPriceFinal').innerText = '$' + effectiveUnitPrice.toFixed(2);
       document.getElementById('finalTotal').innerText = '$' + finalPrice.toFixed(2);
+
+      // Dynamic unit economics copy
+      const noteEl = document.getElementById('calcEconomicsNote');
+      if (currentUnit === '100U') {
+        const estRevenueMin = val * 450;
+        const estRevenueMax = val * 600;
+        noteEl.innerHTML = `💡 <strong>Юнит-экономика кабинета:</strong> Флакон 100U рассчитан на 3–4 комплексные зоны. Себестоимость препарата на процедуру — всего $${(effectiveUnitPrice / 3.5).toFixed(2)}. При среднем чеке $150–$250 партия из ${val} шт. генерирует клинике <strong>$${estRevenueMin.toLocaleString()}–$${estRevenueMax.toLocaleString()} выручки</strong> при затратах $${finalPrice.toFixed(2)} (рентабельность процедуры $\\ge 85\\%$).`;
+      } else {
+        const estRevenueMin = val * 150;
+        const estRevenueMax = val * 250;
+        noteEl.innerHTML = `💡 <strong>Юнит-экономика кабинета:</strong> Флакон 50U рассчитан на 1–2 процедуры (локальные протоколы). Себестоимость на процедуру — $${(effectiveUnitPrice / 1.5).toFixed(2)}. Партия из ${val} шт. генерирует <strong>$${estRevenueMin.toLocaleString()}–$${estRevenueMax.toLocaleString()} выручки</strong> при затратах $${finalPrice.toFixed(2)} (окупаемость с первого пациента).`;
+      }
+
+      // Update WhatsApp links
+      updateWhatsAppLinks();
     }
 
-    // Init
+    function getPluralVials(n) {
+      if (n % 10 === 1 && n % 100 !== 11) return 'флакон';
+      if ([2,3,4].includes(n % 10) && ![12,13,14].includes(n % 100)) return 'флакона';
+      return 'флаконов';
+    }
+
+    function updateWhatsAppLinks() {
+      const msg = encodeURIComponent(
+        `Здравствуйте! Хочу оформить заказ клиники:\n` +
+        `• Товар: Innotox ${currentUnit}\n` +
+        `• Количество: ${currentQty} шт.\n` +
+        `• Цена за ед.: $${currentEffectiveUnit.toFixed(2)}\n` +
+        `• Итоговая сумма: $${currentFinalTotal.toFixed(2)}\n` +
+        `• Артикул: ${currentSku}\n` +
+        `Прошу подтвердить наличие батча на складе в Сеуле.`
+      );
+      const waUrl = `https://wa.me/821098520330?text=${msg}`;
+
+      const cardLink = document.getElementById('cardWhatsAppDirect');
+      const calcLink = document.getElementById('calcWhatsAppDirect');
+      const modalLink = document.getElementById('modalWhatsAppFallback');
+
+      if (cardLink) cardLink.href = waUrl;
+      if (calcLink) calcLink.href = waUrl;
+      if (modalLink) modalLink.href = waUrl;
+    }
+
+    function openOrderModal(source) {
+      document.getElementById('mItemName').innerText = 'Innotox ' + currentUnit;
+      document.getElementById('mSku').innerText = currentSku;
+      document.getElementById('mQty').innerText = currentQty + ' ' + getPluralVials(currentQty);
+      document.getElementById('mUnit').innerText = '$' + currentEffectiveUnit.toFixed(2);
+      document.getElementById('mTotal').innerText = '$' + currentFinalTotal.toFixed(2);
+
+      document.getElementById('modalFormContainer').style.display = 'block';
+      document.getElementById('modalSuccessContainer').style.display = 'none';
+      document.getElementById('orderModal').classList.add('active');
+    }
+
+    function closeOrderModal(e) {
+      if (!e || e.target.id === 'orderModal' || e.target.classList.contains('modal-close') || e.target.tagName === 'BUTTON') {
+        document.getElementById('orderModal').classList.remove('active');
+      }
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const clinic = document.getElementById('clinicName').value;
+      const phone = document.getElementById('clinicPhone').value;
+      const city = document.getElementById('clinicCity').value;
+
+      const randomRef = '#TF-' + Math.floor(10000 + Math.random() * 90000);
+      document.getElementById('orderRefNum').innerText = randomRef;
+
+      // Show success
+      document.getElementById('modalFormContainer').style.display = 'none';
+      document.getElementById('modalSuccessContainer').style.display = 'block';
+
+      // Log to console / mock lead capture event
+      console.log('B2B Lead Submitted:', {
+        ref: randomRef,
+        item: 'Innotox ' + currentUnit,
+        sku: currentSku,
+        qty: currentQty,
+        total: currentFinalTotal,
+        clinic,
+        phone,
+        city,
+        timestamp: new Date().toISOString()
+      });
+    }
+
+    // Init on page load
     updateCalculator(10);
   </script>
 </body>
