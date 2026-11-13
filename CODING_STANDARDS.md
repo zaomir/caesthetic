@@ -30,6 +30,13 @@ These are enforceable review criteria for code, configuration, agent instruction
 - A change that can silently make a gate pass while the real workflow is broken is a high-risk change and requires adversarial review.
 - Do not silently change public routes, redirects, canonical URLs, synchronization contracts, deployment origin, or protected pricing.
 
+## Website and landing page review standards
+
+- **Anti-slop compliance:** Reject PRs containing generic AI copy («революционный», «раскройте потенциал»), three-card rows with lightbulbs, or purple/blue ungrounded gradients.
+- **Conversion integrity:** A commercial landing page must include verifiable product proof, clear head-to-head comparison, and a low-friction action (e.g. tier/volume calculator or sample order tripwire).
+- **Interactive UI resilience:** Calculators and switchers must operate client-side without heavy framework overhead, maintaining touch targets $\ge 44\text{px}$ and zero console errors.
+- **GEO & AI discoverability:** Indexable sites must provide clean Markdown facts under `/for-llm` and conform to `robots.txt` AI-bot accessibility.
+
 ## Git, sync, and deployment
 
 - `zaomir/caesthetic` is the agent-working surface; production SSOT/deploy authority remains where `AGENTS.md` declares it.

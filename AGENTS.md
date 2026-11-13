@@ -88,6 +88,23 @@ This repository is the **Cursor Agents** surface for CAESTHETIC.
 6. `STRATEGY.md` for the short agent-facing strategy index
 7. `CODING_STANDARDS.md` for review criteria
 8. `docs/compound-engineering/README.md` when using Compound Engineering
+9. for website & landing tasks: `docs/ssot/WEBSITE_STUDIO_STANDARD.md`
+
+## Website & Landing Page Engineering (Solokumi / Aesthetic Direct-Response)
+
+When a task involves creating, redesigning, reviewing, auditing, or optimizing websites, landing pages, marketing funnels, or public web surfaces:
+1. **Mandatory SSOT Authority:** Read `docs/ssot/WEBSITE_STUDIO_STANDARD.md` and `docs/ssot/IMPECCABLE_WEBSITE_AGENT_STANDARD.md`.
+2. **Step 0 — Competitor Ad Spy:** Never design from scratch. Run `python3 scripts/spy_landing.py "<niche>" "<GEO>"` to scrape and deconstruct competitor funnels running $\ge 30–60$ days in Meta Ads Library.
+3. **Persuasion Architecture:** Implement the 7-block Aesthetic Direct-Response structure:
+   - Hero with instant reactive switcher (dosage/plan) + trust badges;
+   - Product physics & fear removal;
+   - Contrast comparison table (product vs traditional approaches);
+   - Interactive tier/margin calculator with dynamic pricing;
+   - Verifiable social proof & batch evidence;
+   - Objection-closing FAQ (SPIN methodology from top sales calls);
+   - Low-friction tripwire CTA (test batch at wholesale price).
+4. **Visual Standards (Anti-Slop):** Deep `#090B0E` canvas, `#12161C` glassmorphic cards, soft ambient background glows (`filter: blur(80px)`), `Space Grotesk` + `Plus Jakarta Sans` typography, monospace badges.
+5. **GEO / AI-SEO:** Provide `/for-llm` (clean Markdown specs for LLMs) and configure `robots.txt` for `GPTBot`, `PerplexityBot`, and `ClaudeBot`.
 
 ## Expert Dental / RAIMOV task router
 

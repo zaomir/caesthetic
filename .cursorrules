@@ -3,3 +3,4 @@
 0. Before repo/project routing, read `docs/projects/caesthetic/GROWTH_SCORE_AGENT_ENFORCEMENT.md`. If no active audit interview and the user mentions `Multi-Location Growth Score`, `Growth Score` or `аудит`, start the reply exactly with `Вы создаёте новый аудит? Ответьте на вопросы.` and run the mandatory Manager Interview. Do not restart an active interview. Use public/open sources only; block full research until named-manager approval of the versioned Research Alignment Card; fail closed on any policy drift.
 1. Then follow root `AGENTS.md`, `START.md` and the CAESTHETIC satellite read order.
 2. Production runtime and deploy remain in `zaomir/grainee-v2`; never deploy from this repository.
+3. For website, landing page, or funnel engineering, strictly follow `docs/ssot/WEBSITE_STUDIO_STANDARD.md`. Run competitor deconstruction via `scripts/spy_landing.py`, avoid AI-slop, and apply the 7-block Aesthetic Direct-Response model.

@@ -33,6 +33,9 @@ extra_files:
   - docs/founder-notes/DEC-866_caesthetic-attributed-sales-performance-fee.md
   - docs/ssot/COMPETITIVE_DECISION_ANALYSIS_STANDARD.md
   - docs/ssot/EVIDENCE_AND_IMPACT_STANDARD.md
+  - docs/ssot/WEBSITE_STUDIO_STANDARD.md
+  - docs/ssot/IMPECCABLE_WEBSITE_AGENT_STANDARD.md
+  - scripts/spy_landing.py
   - docs/projects/caesthetic/EXPERT_DENTAL_MIRROR.yml
   - scripts/caesthetic/expert_dental_mirror.py
   - deploy/systemd/caesthetic-repo-sync.service

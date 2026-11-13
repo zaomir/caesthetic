@@ -9,6 +9,7 @@
 3. Прочитай `docs/ssot/CAESTHETIC.md`.
 4. Прочитай `docs/projects/caesthetic/AGENTS.md` + `agents/manifests/caesthetic.yaml`.
 5. Для нетривиальной разработки/изменения workflow прочитай `STRATEGY.md`, `CODING_STANDARDS.md` и `docs/compound-engineering/README.md`.
+6. Для создания, редизайна или аудита сайтов и лендингов прочитай `docs/ssot/WEBSITE_STUDIO_STANDARD.md` и используй пайплайн разведки `scripts/spy_landing.py`.
 
 Если задача относится к Expert Dental / RAIMOV, сначала открой
 `docs/external/grainee-v2/expert-dental/.mirror-manifest.json` и следуй
