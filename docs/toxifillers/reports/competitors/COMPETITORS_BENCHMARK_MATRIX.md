@@ -19,6 +19,7 @@
 | **HoMEso**<br>`ho-me-so.com` | Европа, США, Россия | Набор для безыгольной мезотерапии с сонированной ГК | Моно-продукт ($89–$119), акция «1+1 бесплатно», гарантия 90 дней | Не требуется (стабильная формула ГК) | «Купить сейчас» / Таймер с ограничением | 📄 [Досье](./ho_me_so_com_ru_nc_report.md)<br>📸 [Скриншот](./ho_me_so_com_ru_nc.png) |
 | **Luxe Research Lab**<br>`try.luxeresearchlab.com` | США, Канада, Великобритания | Пептидные комплексы, anti-aging бустеры | Subscription & Bulk tiers ($49–$149), скидки за автозаказ | Стандартная температурная доставка | «Claim Exclusive Offer» / Квиз-воронка | 📄 [Досье](./try_luxeresearchlab_com_adv1_report.md)<br>📸 [Скриншот](./try_luxeresearchlab_com_adv1.png) |
 | **ZAP Clinic Store**<br>`zapclinic.com` | Юго-Восточная Азия, Индонезия | Инъекции ботулотоксина, PDRN Rejuran, лазерные протоколы | Пакетные абонементы на процедуры (B2C/B2B Clinic Pass) | Клинический стационарный холодильный контур | «Book Treatment Package» / Предоплата | 📄 [Досье](./zapclinic_com_store_category_zap_fest_2026_report.md)<br>📸 [Скриншот](./zapclinic_com_store_category_zap_fest_2026.png) |
+| **SIRKA (Эталон)**<br>`s-i-r-k-a.com` | Global, Tier-1 (США, ЕС, UK, CA, AU) | Full-cycle DTC маркетинг для Health & Wellness / БАДов | Бутик-агентство (лимит: 8 клиентов), high-ticket | Не применимо (Digital/Services) | «Book a call» (Calendly 30 min) / Telegram Direct | 📄 [Досье](./sirka_agency_benchmark_report.md)<br>🏆 Double Red Dot Winner |
 
 ---
 
