@@ -27,6 +27,8 @@ related:
   - scripts/caesthetic/entertainment-rotation.py
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Hooppy Posting Operator
 
 ## 0. Decision

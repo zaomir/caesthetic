@@ -25,6 +25,8 @@ related:
   - docs/ssot/EVIDENCE_AND_IMPACT_STANDARD.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Connect4 — концепция и единое объяснение
 
 <a id="connect4-routing"></a>

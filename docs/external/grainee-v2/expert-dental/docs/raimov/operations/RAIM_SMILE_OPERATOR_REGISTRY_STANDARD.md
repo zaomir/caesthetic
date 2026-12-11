@@ -14,6 +14,15 @@ links_to:
 
 # RAIM SMILE — operator registry and transition standard
 
+## 0. Pivot scope · 16.11.2026
+
+Master v3 governs acquisition. Eligible clinics may receive generic leads without
+adopting RAIM SMILE SYSTEM; protocol training applies only to methodology claims.
+Licence/scope/capacity/quality/consent and commercial acceptance still apply.
+Preferred owner-label «Elite Dental» is not a verified legal rename. Асадбек
+`@LisS_050` is owner-confirmed liaison, not documented clinician credential or
+an automatically activated operator. PREIMPLEMENTATION remains honest.
+
 ## 1. Purpose
 
 Registry is the fail-closed source of truth for which clinics may receive RAIM SMILE leads, in which market/program, under which contract and with what current capacity/quality status.

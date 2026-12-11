@@ -9,6 +9,8 @@ owner: CAESTHETIC
 parent: docs/ssot/CAESTHETIC.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Caesthetic Partner Revenue Platform
 
 ## 1. Назначение и граница

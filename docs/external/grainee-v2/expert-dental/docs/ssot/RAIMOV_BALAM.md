@@ -16,6 +16,8 @@ links_to:
   - docs/projects/raimovdental/balam/README.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # RAIMOV / BALAM — стратегия детской клиники
 
 ## 0. Канон решения

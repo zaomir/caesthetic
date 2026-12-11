@@ -7,6 +7,8 @@ scope: Valerie Petra still-photo inventory (identity + IG plates)
 parent: docs/ssot/CAESTHETIC.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC — Valerie Petra avatar photo library
 
 One Dropbox folder is the photo library. Git holds working copies for ops. Do not invent a second cloud folder.

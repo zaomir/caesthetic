@@ -1,3 +1,5 @@
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Dolphin `833304152` autonomy
 
 > **Canon-lock (2026-10-21):** действующие значения лимитов — в [`SOCIAL_ACTIVITY_LIMITS_CANON.md`](SOCIAL_ACTIVITY_LIMITS_CANON.md) §3. При расхождении **выигрывает канон**. В частности: Instagram runtime guard `20 story / 7 like / 2 follow / 2 follow-back / 2 comment` **superseded** → канон `120–180 / 30–50 / 5–8 / 5–8 / 3–8`; LinkedIn connects `5/день·25/нед` **superseded** → канон `10–15/день·50–80/нед`. InMail «no internal cap» остаётся верным (platform credits).

@@ -7,6 +7,8 @@ authority: DEC-842
 parent: docs/ssot/CAESTHETIC_DAILY_GROWTH_NOTE_VIDEO_PIPELINE.md §5 (Evidence Bank lifecycle)
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Evidence Bank — manifest, storage and tooling
 
 V3.2 §5 defines the Evidence Bank's lifecycle (`CAPTURED → PUBLISHABLE →

@@ -11,6 +11,8 @@ operational_root: docs/raimov/operations/expert-dental/
 change_policy: Only by direct user instruction. Do not add, remove, merge, expand or reinterpret plan items.
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental Studio — план первого месяца и отчёты
 
 ## Статус документа

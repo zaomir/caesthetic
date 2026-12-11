@@ -20,6 +20,8 @@ related:
   - docs/founder-notes/DEC-824.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC IG — content placement & amplification
 
 **Surface:** `@caesthetic.growth` · Dolphin `833304152`  

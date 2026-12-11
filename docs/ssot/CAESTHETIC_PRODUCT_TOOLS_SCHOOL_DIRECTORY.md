@@ -1,3 +1,5 @@
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC — Products, Tools, Growth School and Practitioner Directory
 
 **Status:** Proposed canonical architecture  

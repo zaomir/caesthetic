@@ -1,3 +1,5 @@
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # ELITE_DENTAL_STRATEGY.md
 
 **Status:** POINTER / DO NOT EDIT  

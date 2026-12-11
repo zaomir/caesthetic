@@ -8,6 +8,8 @@ parent: docs/ssot/CAESTHETIC_IG_GROWTH_PROGRAM.md
 authority: DEC-832
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC · Daily Growth Note
 
 Canonical Instagram Story video series for `@caesthetic.growth`. Episode 001 is the first published unit and the reusable template.

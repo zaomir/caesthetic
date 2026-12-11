@@ -5,6 +5,8 @@ created: 2026-08-16
 authority: DEC-836
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Video QA System
 
 ## Purpose

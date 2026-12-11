@@ -10,6 +10,8 @@ attributed_sales_authority: docs/founder-notes/DEC-866_caesthetic-attributed-sal
 supersedes_commercial_terms_in: docs/ssot/EXPERT_DENTAL_GROWTH_OFFER.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental Commercial Schedule
 
 This is the active internal negotiation authority for Expert Dental Studio / Raimov. It is not a signed agreement and does not activate invoicing or Performance Fee by itself.

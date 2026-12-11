@@ -1,3 +1,5 @@
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC / aesthetic audience lists — location & use
 
 **Status:** ACTIVE pointer  

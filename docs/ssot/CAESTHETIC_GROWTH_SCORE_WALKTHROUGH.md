@@ -12,6 +12,8 @@ related:
   - docs/ssot/CAESTHETIC.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC — Valerie Growth Score Walkthrough SSOT
 
 This file is the canonical production authority for the human-facing video walkthrough that accompanies an approved CAESTHETIC Growth Score. It is subordinate to `docs/ssot/CAESTHETIC.md`, `docs/caesthetic/growth_score_spec.md` and `docs/ssot/COMPETITIVE_DECISION_ANALYSIS_STANDARD.md` and may not override Growth Score evidence, scoring or product rules.

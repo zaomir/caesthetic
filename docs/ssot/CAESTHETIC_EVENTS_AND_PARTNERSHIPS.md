@@ -16,6 +16,8 @@ related:
   - docs/ssot/MARKETING_SYSTEM_STANDARD.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Events & Partnerships
 
 ## 1. Decision

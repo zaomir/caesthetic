@@ -1,10 +1,10 @@
 # Agents repo sync marker
 
 - **Mode:** bidirectional (DEC-829)
-- **Grainee SHA (pre-commit):** `508871f387aad85b46181f2a6d8da135f7083a2d`
-- **Satellite SHA (pre-commit):** `94252f81391ff516487a0a27de0c67ac37ac7f9f`
-- **Synced at (UTC):** 2026-11-16T15:29:26Z
+- **Grainee SHA (pre-commit):** `60dd1a945c6ff9b197315b5e22e9baa47f2451f7`
+- **Satellite SHA (pre-commit):** `4fdc73c180f3149393ef0d6413f91d823b48a1bc`
+- **Synced at (UTC):** 2026-12-11T22:15:45Z
 - **Script:** `scripts/caesthetic/sync-agents-bidirectional.sh`
-- **Summary:** g2s=0 s2g=0 conflicts=0 expert_mirror_changed=0 expert_writeback=0 expert_writeback_removed=0
+- **Summary:** g2s=78 s2g=0 conflicts=0 expert_mirror_changed=63 expert_writeback=0 expert_writeback_removed=0
 
 Production deploy still ships only from grainee-v2.

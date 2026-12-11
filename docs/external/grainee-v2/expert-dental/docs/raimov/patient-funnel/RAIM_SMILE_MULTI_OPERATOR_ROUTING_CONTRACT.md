@@ -21,7 +21,17 @@ links_to:
 
 Он не активирует marketplace и не разрешает передачу данных без применимого consent/legal basis.
 
-## 2. Current binding
+## 2. Pivot target binding · 16.11.2026
+
+Master v3 и `docs/raimov/governance/RAIM_SMILE_PIVOT_2026-11-16.md` govern acquisition.
+Target manual pilot: `routing_mode=PATIENT_SELECTED`, `brand_origin=raim_smile`,
+`selected_operator_id=null` until choice/consent. Conditional preferred partner
+после patient fit, capacity/SLA и expected platform contribution. Owner-label
+«Elite Dental» требует legal/operator mapping; no automatic rename. origin_country/city и treatment_country/city разделены. Manual acceptance/booking/visit/earned/collected readback
+предшествует API/auction. Missing settlement/SLA переводит новые предложения
+к другому eligible варианту с consent. This target is NOT live runtime.
+
+### Historical binding before pivot
 
 ```text
 routing_mode = DESIGNATED_OPERATOR

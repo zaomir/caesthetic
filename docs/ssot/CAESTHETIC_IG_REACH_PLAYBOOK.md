@@ -21,6 +21,8 @@ related:
   - docs/founder-notes/DEC-824.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC IG — reach playbook (audience sees *our* posts)
 
 **Surface:** `@caesthetic.growth` · `B_CAE_IG` · Dolphin `833304152`  

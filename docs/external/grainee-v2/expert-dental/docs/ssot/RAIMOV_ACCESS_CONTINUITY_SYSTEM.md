@@ -13,6 +13,8 @@ links_to:
   - docs/founder-notes/DEC-786_expert-dental-patient-motivation-system.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # RAIMOV DENTAL ACCESS & CONTINUITY SYSTEM
 
 ## 0. Главный вывод

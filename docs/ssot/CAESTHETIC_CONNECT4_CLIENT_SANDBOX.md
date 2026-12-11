@@ -31,6 +31,8 @@ scope: >
   через design-token pack и live-adapters карт/соцсетей/репутации.
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Connect4 Client Sandbox
 
 <a id="c4cs-routing"></a>

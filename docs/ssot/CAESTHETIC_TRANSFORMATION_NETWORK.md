@@ -10,6 +10,8 @@ links_to:
   - docs/founder-notes/DEC-CAESTHETIC-DEPOSIT-AS-ACQUISITION-FEE-20260714.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC TRANSFORMATION NETWORK — SSOT
 
 ## 0. Решение

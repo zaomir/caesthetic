@@ -11,6 +11,8 @@ source_doctors: site-raimovdental/patient-site/content/doctors.mjs
 source_credentials: site-raimovdental/patient-site/content/credentials.mjs
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental — лицензия, услуги и квалификация врачей
 
 ## 0. Статус и граница доказанности

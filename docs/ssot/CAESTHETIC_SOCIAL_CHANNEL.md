@@ -12,9 +12,11 @@ related:
   - docs/projects/social-automation/README.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC_SOCIAL_CHANNEL — ChatGPT → GitHub → VPS2402
 
-> **Canon-lock (2026-10-21):** значения лимитов в этом файле подчинены [`SOCIAL_ACTIVITY_LIMITS_CANON.md`](SOCIAL_ACTIVITY_LIMITS_CANON.md). InMail `20/day, 140/week, 600/month` **superseded** → platform credits only (без внутреннего капа). При расхождении выигрывает канон.
+> **Canon-lock (2026-11-23):** все дневные количества берутся только из [`Social-Activity-Limits.xlsx`](../../services/desk-api/Social-Activity-Limits.xlsx). InMail использует правило остатка не более 80 кредитов к 30-му числу.
 
 Permanent typed Agent API for CAESTHETIC social checks, publication and allowed interactions. ChatGPT does **not** hand tasks to Cursor for routine work.
 

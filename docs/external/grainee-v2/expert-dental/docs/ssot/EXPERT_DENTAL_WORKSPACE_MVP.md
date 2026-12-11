@@ -1,3 +1,5 @@
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental Workspace MVP
 
 **Status:** approved for MVP implementation  

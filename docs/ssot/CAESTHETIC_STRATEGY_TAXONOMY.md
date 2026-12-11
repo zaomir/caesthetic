@@ -12,6 +12,8 @@ related:
   - docs/ssot/CAESTHETIC_LAUNCH_PRIORITIES.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Strategy Taxonomy
 
 > Каноническая структура, по которой команда раскладывает стратегию, задачи и визуальную карту системы.

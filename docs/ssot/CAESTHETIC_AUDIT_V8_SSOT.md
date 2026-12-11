@@ -9,6 +9,8 @@ authority: experimental presentation; production route remains v6 until explicit
 evidence_policy: public_sources_only
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC — Audit v8 SSOT
 
 ## 1. Purpose

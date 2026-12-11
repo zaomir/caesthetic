@@ -9,6 +9,8 @@ parent: docs/ssot/CAESTHETIC_DAILY_GROWTH_NOTE_VIDEO_PIPELINE.md
 does_not_supersede: Reel System V3.3, Format A §3B, Format B v1.1, DEC-838 freeze
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Reel Automation — operational SSOT
 
 **Read this file** when an agent is asked: do we have ElevenLabs / Kling;

@@ -16,6 +16,8 @@ related:
   - docs/ssot/CAESTHETIC_HEYGEN_PRODUCTION_SYSTEM.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC IG — weekday Story templates (1 week)
 
 **Surface:** `@caesthetic.growth`  

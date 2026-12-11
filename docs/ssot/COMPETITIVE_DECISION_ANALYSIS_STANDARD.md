@@ -12,6 +12,8 @@ related:
   - docs/ssot/EVIDENCE_AND_IMPACT_STANDARD.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # COMPETITIVE_DECISION_ANALYSIS_STANDARD
 
 ## 1. Purpose

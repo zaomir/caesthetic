@@ -7,6 +7,8 @@ scope: Reel production assets, mockups, editor handoff and visual evidence syste
 parent: docs/ssot/CAESTHETIC.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Visual Asset Library
 
 ## Purpose

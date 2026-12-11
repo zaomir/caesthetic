@@ -10,6 +10,8 @@ supersedes: site-caesthetic/DESIGN.md visual rules v2.1
 baseline_ref: 5dad5f00ed2a1105a0542ff42841bdd612ec4374
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 ## Report access — owner decision 2026-09-10
 
 Cases, reports and manager-review pages open by direct link without a password by default. Set a password only on a direct instruction for the named page/package, recorded with its source. Preserve noindex, catalog rules and diagnostic review status. Authority: `docs/ssot/CAESTHETIC_GROWTH_SCORE_ACCESS_STANDARD.md`. Earlier mandatory PIN/password language is superseded; private catalog visibility is not authentication.

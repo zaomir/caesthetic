@@ -11,6 +11,8 @@ deploy_performed: false
 publication_performed: false
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Evidence Unit v2 — phases 1–5 verification
 
 ## Executed scope

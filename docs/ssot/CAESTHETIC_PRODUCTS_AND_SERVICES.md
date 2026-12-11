@@ -15,6 +15,8 @@ source_register: docs/projects/caesthetic/product/PRODUCTS_AND_SERVICES_SOURCES.
 issue: "#1520"
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC — Продукты и услуги
 
 

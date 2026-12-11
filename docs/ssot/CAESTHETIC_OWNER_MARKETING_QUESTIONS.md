@@ -7,6 +7,8 @@ scope: US aesthetic-practice owner VOC, editorial questions, first-carousel topi
 parent: docs/ssot/CAESTHETIC.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC — Owner Marketing Questions SSOT
 
 ## 1. Purpose and authority

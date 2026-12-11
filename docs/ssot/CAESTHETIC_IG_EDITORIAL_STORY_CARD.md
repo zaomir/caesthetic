@@ -8,6 +8,8 @@ parent: docs/ssot/CAESTHETIC_IG_GROWTH_PROGRAM.md
 authority: DEC-833
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC · Valerie Editorial Story Card V2
 
 Canonical still-card for `@caesthetic.growth` Daily Growth Note photos. Separate from the video Text Card (DEC-832).

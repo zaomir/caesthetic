@@ -1,3 +1,5 @@
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # RAIMOV_OPS_ACCESS — Secure production ops for ChatGPT (SSOT)
 
 **Status:** active  

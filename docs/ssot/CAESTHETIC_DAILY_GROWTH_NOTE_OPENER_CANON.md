@@ -7,6 +7,8 @@ updated: 2026-08-18
 authority: CAESTHETIC visual canon, DEC-839 opening amendment
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Daily Growth Note — Editorial Opener Canon
 
 ## Canonical layout

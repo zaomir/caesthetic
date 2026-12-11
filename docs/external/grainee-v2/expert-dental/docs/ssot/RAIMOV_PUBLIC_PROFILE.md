@@ -1,3 +1,5 @@
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # RAIMOV_PUBLIC_PROFILE.md — living SSOT публичной информации
 
 **Версия:** 1.3

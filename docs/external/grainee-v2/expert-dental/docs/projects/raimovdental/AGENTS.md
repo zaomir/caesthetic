@@ -1,11 +1,34 @@
 # RAIMOV ecosystem — project AGENTS
 
+## Instagram RAIM SMILE
+
+Официальный аккаунт — [@raimsmile](https://www.instagram.com/raimsmile/). В РУТ этому аккаунту соответствуют проект `raimovdental` и профиль Dolphin `905912126`. Поручение о росте подписчиков передаётся в РУТ исходным текстом. Условия начала, материалы и метрики описаны в [плане органического пилота](https://github.com/zaomir/grainee-v2/blob/main/docs/raimov/leadgen/INSTAGRAM_ORGANIC_PILOT.md).
+
+Для поручения о карточке передавайте в контексте полный адрес GitHub из ссылки выше. Проект очереди — `raimovdental`, владелец файла — `zaomir/grainee-v2`. На совместимом входе `POST /routines/jobs` для определённого задания по производству видео передавайте исходный текст, `args.role=designer` и строку `args.context` с форматом, источником и ожидаемым результатом. Старая версия классификатора теряет переданный контекст при выборе роли. Для нового входа `POST /routines/intake` используйте исходный конверт с `context`. Ремонт общего Desk передавайте в `infra` со ссылкой на исходную проектную задачу.
+
+## Исполнитель пилота RAIM SMILE · 19.11.2026
+
+В текущем пилоте работаем с Expert Dental Studio в Бишкеке. Атабек — клинический контакт, Асадбек — агент RAIM для рабочей связи с клиникой. Остальные клиники из исследования используются для сравнения цен и будущих обсуждений. Для решений о текущем исполнителе читать [стратегию](../../ssot/RAIM_SMILE_MARKETING_SEGMENT_STRATEGY.md), [портфель Expert](../../ssot/RAIM_SMILE_PRODUCT_PORTFOLIO.md) и [срез по четырём странам](../../research/raimov/central-asia-clinics-2026-11-19/README.md).
+
+## RAIM SMILE acquisition update · 16.11.2026
+
+Действует собственный полностью онлайн leadgen под брендом **RAIM SMILE**. Любая
+approved clinic; preferred partner условен по patient fit, platform economics, SLA
+и capacity. Асадбек `@LisS_050` owner-confirmed liaison; Month-1 cash cap $500.
+Authority: `docs/ssot/RAIM_SMILE_MARKETING_SEGMENT_STRATEGY.md` v3 и
+`docs/raimov/governance/RAIM_SMILE_PIVOT_2026-11-16.md`; execution:
+`docs/raimov/leadgen/MONTH_1_LAUNCH_PLAN.md`; research:
+`docs/research/raimov/RAIM_SMILE_MARKETS_AND_GUERRILLA_2026-11-16.md`.
+Для acquisition эта запись имеет приоритет над прежними bindings/roadmap ниже.
+RAIM SMILE SYSTEM/clinical IP, история и обязательства клиники сохраняются;
+новые intake/marketplace/кампании не объявляются LIVE.
+
 
 ## Caesthetic Partner Revenue Platform — shared route (2026-09-09)
 
 For partner acquisition/commercial platform tasks, read CPRP master → Expert Dental KG pilot → RAIM SMILE local product/operator contracts. This specializes the RAIM read-first rule for this topic. Platform ownership, Twenty sync and remote partner operations are CAESTHETIC-owned; clinical/product truth remains local.
 
-[CPRP master](../../ssot/CAESTHETIC_PARTNER_REVENUE_PLATFORM.md) · [Topic/file router](../../caesthetic/partner-revenue/README.md).
+[CPRP master](https://github.com/zaomir/grainee-v2/blob/main/docs/ssot/CAESTHETIC_PARTNER_REVENUE_PLATFORM.md) · [Topic/file router](https://github.com/zaomir/grainee-v2/blob/main/docs/caesthetic/partner-revenue/README.md).
 
 **Purpose:** Expert Dental Studio growth system, RAIMOV DENTAL as Atabek Raimov's personal expert platform and master brand, evidence-aware RAIMOV WHOLE PERSON, RAIM SMILE SYSTEM, Whole-Person Study Club, Treatment Planning Intensive, future Raimov Academy, directly controlled clinic growth and future ELITE DENTAL readiness.
 

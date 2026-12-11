@@ -6,6 +6,8 @@ authority: implementation
 primary_domain: marketing-ecosystem
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Instagram Comment Inbound Routing
 
 ## Purpose

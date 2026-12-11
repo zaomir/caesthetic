@@ -9,6 +9,8 @@ applies_to: episodes explicitly declaring format_system CAESTHETIC Reel Format B
 does_not_supersede: CAESTHETIC Reel System V3.3 (Format A)
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Reel Format B v1.1
 
 ## 0. Authority and pipeline

@@ -8,6 +8,8 @@ parent: docs/ssot/CAESTHETIC_IG_GROWTH_PROGRAM.md
 authority: DEC-831
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC IG Template Reel Factory
 
 > **V3 HOLD (DEC-838, 2026-08-18):** this DEC-831 factory is not authorized for

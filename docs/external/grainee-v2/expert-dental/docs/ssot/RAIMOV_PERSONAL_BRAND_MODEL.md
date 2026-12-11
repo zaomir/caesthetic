@@ -9,6 +9,8 @@ decision: docs/founder-notes/DEC-863_atabek-personal-brand-model-v1.md
 superseded_by: docs/ssot/RAIMOV_WHOLE_PERSON_BRAND.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Atabek Raimov Personal Brand Model v1
 
 > **SUPERSEDED on 2026-08-30 by `DEC-864` and `docs/ssot/RAIMOV_WHOLE_PERSON_BRAND.md`.** This file is retained for decision history. Do not use its Clinical Case Club sequencing as current canon. Valid operator, consent, evidence and Academy-gating boundaries continue through the new SSOT.

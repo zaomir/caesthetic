@@ -1,3 +1,5 @@
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Instagram VOC → контент-матрица (aesthetic academies)
 
 > **SUPERSEDED for CAESTHETIC Phase-1 feed (2026-08-11).**  

@@ -5,6 +5,8 @@ version: 1.0
 created: 2026-08-16
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC_PIPELINE_MONITOR_V1
 
 ## Purpose

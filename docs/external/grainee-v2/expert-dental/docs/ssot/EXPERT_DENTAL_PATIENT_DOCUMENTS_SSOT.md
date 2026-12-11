@@ -19,6 +19,8 @@ links_to:
   - docs/legal/raimov/expert-dental/offer-release-1/guides/admins.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental — SSOT пациентских документов v2.4
 
 ## Редакция оферты 09.09.2026 — ED-OFFER-1.1

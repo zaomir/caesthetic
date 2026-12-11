@@ -8,6 +8,8 @@ parent: docs/ssot/RAIMOV.md
 source: docs/temp/Ответы на вопросы маркетинг.pdf + .rtf (2026-08-14); Pages original same day
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental — ответы на маркетинговые вопросы (врачи / запись)
 
 ## 1. Purpose and authority

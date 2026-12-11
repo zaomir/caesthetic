@@ -11,6 +11,8 @@ parent_strategy: docs/ssot/EXPERT_DENTAL_RAIMOV_ELITE_STRATEGY.md
 scope: текущий сайт, блог, SEO, UX, контент, конверсия, аналитика и будущая замена сайта
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # EXPERT_DENTAL_WEBSITE_SSOT
 
 ## 0. Назначение документа

@@ -11,6 +11,8 @@ links_to:
   - docs/ssot/CAESTHETIC_ENTERTAINMENT_VOC_TOPIC_BANK.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Entertainment Reels Reference Map (CLEAN)
 
 This Git file stores only a clean classification of the 50 downloaded public Reel references. It intentionally excludes creator handles, personal names, profile bios, source URLs and shortcode-based filenames. RAW provenance lives outside Git in Dropbox restricted storage.

@@ -1,3 +1,5 @@
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Instagram: поиск студентов aesthetic-академий через Apify
 
 > **SUPERSEDED for CAESTHETIC Phase-1 feed / ICP (2026-08-11).**  

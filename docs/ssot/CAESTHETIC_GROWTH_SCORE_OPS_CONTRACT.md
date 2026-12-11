@@ -12,6 +12,8 @@ related:
   - scripts/caesthetic/growth-score-ops-contract.mjs
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Growth Score — ops contract
 
 Executable constants live in `scripts/caesthetic/growth-score-ops-contract.mjs`. This file is the human SSOT. Product diagnosis rules stay in `docs/ssot/CAESTHETIC.md` and `docs/caesthetic/growth_score_spec.md`.

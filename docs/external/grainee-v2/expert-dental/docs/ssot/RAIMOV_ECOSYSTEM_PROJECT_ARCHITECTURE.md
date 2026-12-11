@@ -1,4 +1,19 @@
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # RAIMOV_ECOSYSTEM_PROJECT_ARCHITECTURE.md
+
+## RAIM SMILE acquisition update · 16.11.2026
+
+Действует собственный полностью онлайн leadgen под брендом **RAIM SMILE**. Любая
+approved clinic; preferred partner условен по patient fit, platform economics, SLA
+и capacity. Асадбек `@LisS_050` owner-confirmed liaison; Month-1 cash cap $500.
+Authority: `docs/ssot/RAIM_SMILE_MARKETING_SEGMENT_STRATEGY.md` v3 и
+`docs/raimov/governance/RAIM_SMILE_PIVOT_2026-11-16.md`; execution:
+`docs/raimov/leadgen/MONTH_1_LAUNCH_PLAN.md`; research:
+`docs/research/raimov/RAIM_SMILE_MARKETS_AND_GUERRILLA_2026-11-16.md`.
+Для acquisition эта запись имеет приоритет над прежними bindings/roadmap ниже.
+RAIM SMILE SYSTEM/clinical IP, история и обязательства клиники сохраняются;
+новые intake/marketplace/кампании не объявляются LIVE.
 
 > **Implementation profile** of `docs/ssot/PROJECT_ARCHITECTURE_STANDARD.md` (global canon). This file defines the domain-specific topology for the Healthcare Ecosystem. It is not an alternative global standard.
 

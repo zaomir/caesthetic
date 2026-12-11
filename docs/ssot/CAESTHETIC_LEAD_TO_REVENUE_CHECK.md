@@ -24,6 +24,8 @@ supersedes_scope:
   - any prior rule that renders the Lead-to-Revenue Check only once, hides it until self-selection or infers user hesitation from page behavior
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Lead-to-Revenue Check — canonical contract
 
 ## 1. Product role

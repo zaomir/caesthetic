@@ -1,3 +1,5 @@
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental · Doctor Portrait Canon
 
 Status: ACTIVE SSOT

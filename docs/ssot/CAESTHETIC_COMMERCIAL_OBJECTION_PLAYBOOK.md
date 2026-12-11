@@ -9,6 +9,8 @@ parent: docs/ssot/CAESTHETIC_GROWTH_ECONOMICS_ENGINE.md
 global_negotiation: docs/ssot/MARKETING_NEGOTIATION_STRATEGY.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Commercial Objection Playbook
 
 

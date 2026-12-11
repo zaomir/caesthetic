@@ -9,6 +9,8 @@ parent: docs/ssot/CAESTHETIC_REEL_FORMAT_B.md
 authority: DEC-841 (Format B v1.1 decision note)
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Reel Format B — Topic Bank
 
 ## 0. Status and authority

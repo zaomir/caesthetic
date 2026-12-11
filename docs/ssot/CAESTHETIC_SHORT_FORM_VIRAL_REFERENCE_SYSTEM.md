@@ -12,6 +12,8 @@ links_to:
   - docs/projects/caesthetic/operations/ig-growth/11-ENTERTAINMENT_REELS_ROTATION_PLAN.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Short-Form Viral Reference System
 
 This is the CAESTHETIC sync-safe profile of the reusable method for finding, scoring, saving and adapting short-form video references. It is performance-first, then ICP-filtered. For Phase 1 it protects the informational Reel engine and treats entertainment primarily as owner-language/VOC capture, not broad reach.

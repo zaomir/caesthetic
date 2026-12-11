@@ -12,6 +12,8 @@ global_productization: docs/ssot/PRODUCTIZATION_AND_GROWTH_CONTROL_STANDARD.md
 global_evidence: docs/ssot/EVIDENCE_AND_IMPACT_STANDARD.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Growth System Operating Model
 
 

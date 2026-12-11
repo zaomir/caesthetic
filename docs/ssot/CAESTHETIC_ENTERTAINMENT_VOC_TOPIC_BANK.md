@@ -12,6 +12,8 @@ links_to:
   - docs/projects/caesthetic/operations/ig-growth/11-ENTERTAINMENT_REELS_ROTATION_PLAN.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Entertainment/VOC Topic Bank
 
 ## 1. Purpose

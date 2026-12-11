@@ -28,6 +28,8 @@ links_to:
   - docs/ssot/WEBSITE_STUDIO_STANDARD.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # RAIMOV DENTAL WEBSITE STRATEGY
 
 ## Whole-Person personal-brand override (2026-08-30)

@@ -1,11 +1,24 @@
 # raimovdental — runtime project router
 
+## RAIM SMILE acquisition update · 16.11.2026
+
+Действует собственный полностью онлайн leadgen под брендом **RAIM SMILE**. Любая
+approved clinic; preferred partner условен по patient fit, platform economics, SLA
+и capacity. Асадбек `@LisS_050` owner-confirmed liaison; Month-1 cash cap $500.
+Authority: `docs/ssot/RAIM_SMILE_MARKETING_SEGMENT_STRATEGY.md` v3 и
+`docs/raimov/governance/RAIM_SMILE_PIVOT_2026-11-16.md`; execution:
+`docs/raimov/leadgen/MONTH_1_LAUNCH_PLAN.md`; research:
+`docs/research/raimov/RAIM_SMILE_MARKETS_AND_GUERRILLA_2026-11-16.md`.
+Для acquisition эта запись имеет приоритет над прежними bindings/roadmap ниже.
+RAIM SMILE SYSTEM/clinical IP, история и обязательства клиники сохраняются;
+новые intake/marketplace/кампании не объявляются LIVE.
+
 
 ## Caesthetic Partner Revenue Platform — shared route (2026-09-09)
 
 CPRP — отдельный коммерческий слой CAESTHETIC для разных клиентов, партнёров и стран. Expert Dental — пилот. Все партнёрские взаимодействия ведёт CAESTHETIC в интересах конкретного клиента; основной путь согласования дистанционный. Twenty — CRM CAESTHETIC, клиентская CRM сохраняет service/clinical truth, CPRP — attribution/ledger. При подготовке оффера проверить релевантность и читать OFFER_REUSE; пилотные 30/10 не являются глобальным тарифом. Это knowledge/capability route, без нового runtime unit. Для партнёрского проекта: глобальный master → PILOT_EXPERT_DENTAL_KG → локальные RAIM SMILE продукт/оператор contracts.
 
-[CPRP master](../../ssot/CAESTHETIC_PARTNER_REVENUE_PLATFORM.md) · [Topic/file router](../../caesthetic/partner-revenue/README.md).
+[CPRP master](https://github.com/zaomir/grainee-v2/blob/main/docs/ssot/CAESTHETIC_PARTNER_REVENUE_PLATFORM.md) · [Topic/file router](https://github.com/zaomir/grainee-v2/blob/main/docs/caesthetic/partner-revenue/README.md).
 
 > Runtime excerpt for `site-raimovdental/`. Healthcare-domain strategy lives under `docs/ssot/RAIMOV*.md`, `docs/ssot/RAIM_SMILE*.md` and `docs/projects/healthcare-ecosystem/`.
 

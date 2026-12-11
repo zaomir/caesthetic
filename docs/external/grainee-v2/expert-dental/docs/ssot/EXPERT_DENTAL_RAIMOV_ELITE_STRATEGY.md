@@ -8,6 +8,8 @@ audience: Дмитрий и Раимов Атабек Саидович
 current_business: стоматология «Эксперт Дентал Студия», Бишкек
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Стратегия роста «Эксперт Дентал Студия» и экосистемы RAIMOV / ELITE DENTAL
 
 ## Owner-approved personal-brand canon (2026-08-30)

@@ -12,6 +12,8 @@ related:
   - site-caesthetic/case-studies/README.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC case studies collection
 
 The catalog helps a practice owner recognize a relevant situation, understand the approach and decide whether to read the case. The case page explains the work, its applicability and the basis for any result claims. Both use the same published record and editorial summary.

@@ -10,6 +10,8 @@ client_schedule_pattern: docs/ssot/*_COMMERCIAL_SCHEDULE.md
 global_commercial_parent: docs/ssot/MARKETING_SYSTEM_STANDARD.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Growth Economics Engine
 
 

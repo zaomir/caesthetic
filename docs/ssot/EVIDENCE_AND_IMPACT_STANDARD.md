@@ -13,6 +13,8 @@ related:
   - docs/ssot/PROJECT_ARCHITECTURE_STANDARD.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # EVIDENCE_AND_IMPACT_STANDARD
 
 ## 1. Purpose

@@ -19,6 +19,8 @@ supersedes_scope:
   - ad hoc Check500 cards, gradients, rounded SaaS shells, alternate CTA colors, alternate type systems or hidden fine print
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Check500 reusable section — canonical component standard
 
 ## 1. Purpose and authority

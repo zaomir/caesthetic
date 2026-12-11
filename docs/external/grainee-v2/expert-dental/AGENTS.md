@@ -1,39 +1,7 @@
-# AGENTS.md — root agent entry (Phase 1 slim + DEC-757 token budget)
+## 18 November 2026 follow-up
+The later migration delivery receipt and the scoped [group-task repair](docs/ops/routine-services/GROUP_TASK_REPAIR_2026-11-18.md) supersede the older 17 November UNSENT observation below. Preserve accepted external effects; do not repeat control delivery to test group/task repairs. The group repair has its own bounded acceptance, not a blanket re-acceptance of migration or savings claims.
 
-## Server access (2026-11-15)
-
-Use the shared MCP server `vds2402-http`. In a configured Cloud environment,
-`/home/agent/bin/vds-exec` is the shell fallback; verify it exists before relying on it.
-ChatGPT's VDS2402 Server plugin is a separate route, not proof of Cloud environment setup.
-Before server changes, run `hostname; whoami; sudo -n whoami` and require
-`vps2402`, `codex`, `root` respectively. Never print credentials or put them in
-responses, logs, or repository files. Task-specific connection restrictions take precedence:
-**TASK-0015 is SSH-only**, so do not use HTTP MCP or the plugin for that task.
-These instructions do not create tools or grant permissions.
-
-
-## 🔒 Simon outreach production canon (2026-10-22) — roll back to it, never around it
-
-`docs/ssot/SIMON_OUTREACH_PRODUCTION_CANON_2026-10-22.md`, tag `simon-outreach-canon-2026-10-30` (was `simon-outreach-canon-2026-10-22`, superseded 2026-10-30). Before and after touching
-`scripts/vps2402/*simon*`, `scripts/simon/`, `services/social-browser-operator/`, `config/simon-outreach/` or the text canon run
-`python3 scripts/simon/canon_verify.py`; on drift run `--restore`. Only the founder's literal instruction may re-baseline (`--update`).
-
-## 🔒 Simon ICP filters are founder-locked (DEC-SIMON-027, 2026-10-22)
-
-ICP data = LinkedIn only; no external services; no evidence/fact gate; activity window for every account = Mon-Fri 09:00-18:00 Europe/Paris, end exclusive, weekends closed, `config/simon-outreach/send-window.json` (DEC-SIMON-078, founder 2026-10-30 13:57 UTC, verbatim: «все активности во всех аккантах - с 9.00 до 18.00 по Парижу кроме выходных. внеси изменения в канон и проверь конфликты.»; supersedes the DEC-SIMON-029 slots; the London windows of DEC-027 and canon v2.4 stay superseded). Exception: Caesthetic (Instagram/TikTok of the US clinic) runs on the New York window (America/New_York, Mon-Fri 09:00-17:00), founder 2026-10-30 17:44 UTC «Caesthetic: оставить окно Нью-Йорка» (ca-eu-trade DECISIONS row 137). Exception: Victoria's reminder window stays 08:00-21:00 Europe/Madrid (≤2 reminders/day), founder 2026-10-30 17:54 UTC «8-21 по мадриду» (ca-eu-trade DECISIONS row 138).
-**No agent may add, remove or edit a source, gate, filter, keyword, saved search or window in
-`config/simon-outreach/icp-filters.json`, or edit the InMail text canon, without a literal instruction from
-the founder in the current conversation.** `tests/ops/test_simon_icp_filter_lock.py` fails on any drift.
-The send freeze was lifted on 2026-10-22 at the founder's instruction (commit `37606d5a8d` removed
-`config/simon-outreach/SEND_FREEZE.json`). Gates G1–G5 of
-`docs/ops/sender1/SIMON_OUTREACH_P0_REPAIR_PLAN_2026-10-22.md` remain the reliability backlog; never message anyone in
-`config/simon-outreach/do-not-contact.json`.
-
-**Simon outreach — работа по пайплайну:** карта блоков `docs/ssot/SIMON_OUTREACH_PIPELINE_2026-10-22.md`, строгий рунбук
-`docs/ops/simon-outreach/AGENT_RUNBOOK.md`, проверка `python3 scripts/simon/pipeline_check.py`. Реальная отправка — автономно, без фразы и go основателя (t14u, DEC-SIMON-074); digest-фраза `ОТПРАВИТЬ <batch> <digest12>` — только технический контроль неизменности пачки, исполнитель берёт её из вывода проверки сам. Окно — пн–пт 09:00–18:00 Paris (DEC-SIMON-078). Неотвеченные треды — не гейт (DEC-SIMON-036; снят в коде этапом A, DEC-SIMON-037).
-Решения по автопилоту и починка этапа A — `docs/founder-notes/DEC-SIMON-037_autopilot_decisions_and_stage_a_repair.md`;
-целевой контур и этапы — `docs/ssot/SIMON_OUTREACH_AUTOPILOT_PROPOSAL_2026-10-22.md`. Автопилот (DEC-SIMON-039): `scripts/vps2402/simon_autopilot.py status`; фраза основателя `ВКЛЮЧИТЬ АВТОПИЛОТ` больше не нужна (DEC-SIMON-074); `policy_sha` остаётся техническим замком — после изменения политики автопилот ждёт переутверждения политики.
-
+<!-- migration-installed-context-2026-11-17:v11 -->
 ## 🔴 ASR-1 — автономный ship, НОЛЬ напоминаний (founder-literal, 2026-10-21)
 
 **Основатель не напоминает про коммит, merge, push и deploy.** Всё, что агент
@@ -81,6 +49,88 @@ public surface) **в том же ходе**, без вопроса и без «�
   только буквальной командой основателя.
 
 <!-- durable-agent-execution:v1 -->
+
+## Состояние миграции на 17 ноября 2026
+Вход A10/A16 остаётся UNSENT. MIME/provenance и три модуля постоянной защиты исходного намерения установлены и независимо приняты; 153 целевые проверки установленного кода прошли. Защиту legacy-обработчика теперь принял настоящий работающий процесс; независимая проверка установки принята. Повторять установку или переключение процесса не требуется.
+Контроллер V2e с ожиданием точного входящего письма прошёл 182 целевые проверки и независимую проверку исходников. Ожидание использует один прежний бюджет и не меняет рабочий курсор почты. Конкретный полный план реального теста независимо принят (81 проверка). Настоящий A10/A16 ещё не выполнен: остаются исходное окно, свежая проверка условий и единственный назначенный вход.
+Исходное окно — 17 ноября 09:00–16:50 Atlantic/Canary; единственное продолжение — 09:05. Принятые A11/A29, A15, прогрев и платные действия не повторять. Сохранять более новые изменения Desk и проекта; не включать общий live/backlog и не создавать конкурирующий исполнитель. Старый вариант записи общего календаря отклонён.
+29 отдельных принятых сценариев сохраняются; A10/A16, A27, остальные человеческие входы/цели/Grok, A33/A34/A35 открыты. Экономия и остаток квот не измерены. Общий вход служб и аутентифицированный каталог Desk проверены в объёме 37 операций / 23 проекта. Новый проверяющий модуль квитанций сам по себе не добавляет отправку в каталог.
+[Установленная защита и границы](docs/ops/routine-services/A10_A16_V5_INSTALLED_GUARDS_PUBLIC_ACCEPTANCE.json) · [Условия исходного продолжения](docs/ops/routine-services/NEXT_WINDOW_PUBLIC_CONTINUATION_2026-11-17.json). Ниже сохранены исторические результаты.
+<!-- /migration-installed-context-2026-11-17:v11 -->
+
+<!-- shared-services-entry:2026-11-16 -->
+## Shared routine services — owner instruction 16 November 2026
+For routine work in any project (ICP, outreach, correspondence/WhatsApp, CRM,
+copywriting, sites or server work), first read
+[the common service entry](docs/ops/routine-services/shared-services-repair/ENTRY.md)
+and the authenticated Desk catalog. For Telegram personal-account API / MTProto /
+@client_support_911, first read [the Telegram API runbook](docs/ssot/TELEGRAM_ACCOUNT_API.md).
+Use the existing native service and stable
+intent key; do not create a competing sender, queue, schedule or project-specific
+service. Preserve the original goal, project canon and canonical discussion.
+Submit every actionable assignment through Desk before its first operational tool call, using the original wording, project and a stable source-event ID. This applies to Codex, Claude, Grok, Telegram, scheduled agents and their delegates. A reminder from the owner is unnecessary. Reuse the returned task ID on redelivery. Already dispatched native workers continue within the recorded task.
+For a missing repeatable operation, Desk owns the original request until a shared service is extended or created, registered, documented in the routine canon, tested and released. Resume the same request with its original effect keys. Check uncertain effects before any retry. Project and channel grants still apply.
+<!-- /shared-services-entry:2026-11-16 -->
+
+**t1326u (founder, 19.11.2026):** routine work is done **only through the routine services** inventoried in [docs/ssot/ROUTINE_SERVICES.md](docs/ssot/ROUTINE_SERVICES.md), section t1326u: the Desk routine queue, vps2402 timers and cron, the email pilot, the agent-api bridge, approval-gate, WAHA, twenty-sync and reader. Every routine task needs a completion report from the service (id, state, evidence, time); a task without one stays open. When an executable request hits a technical gap, keep its original ID, use the shared capability repair and release procedure, and resume the requested effect. A GitHub issue, quota refusal, or engineering handoff alone does not close that request. Report a concrete owner-only dependency when the authorized routes are exhausted. Grok bots keep decisions, exceptions, complex code and PRs, QA, incidents and contact with the founder. Bots without ssh submit through Сисадмин.
+
+# AGENTS.md — root agent entry (Phase 1 slim + DEC-757 token budget)
+
+## Server access (2026-11-15)
+
+Use the shared MCP server `vds2402-http`. In a configured Cloud environment,
+`/home/agent/bin/vds-exec` is the shell fallback; verify it exists before relying on it.
+ChatGPT's VDS2402 Server plugin is a separate route, not proof of Cloud environment setup.
+Before server changes, run `hostname; whoami; sudo -n whoami` and require
+`vps2402`, `codex`, `root` respectively. Never print credentials or put them in
+responses, logs, or repository files. Task-specific connection restrictions take precedence:
+**TASK-0015 is SSH-only**, so do not use HTTP MCP or the plugin for that task.
+These instructions do not create tools or grant permissions.
+
+## Universal Dolphin{anty} pre-router — MCP only (owner decision 2026-12-11 — any agent / any repo)
+
+**Owner order, literal:** «оставить только: скрипты будут работать только через MCP — поправь инструкции в репо для
+всех агентов». **Any work touching Dolphin{anty}** — browser profiles, CDP, proxies, LinkedIn/Instagram/Facebook
+automation, starting or stopping a profile, reading cookies/session storage — **reads
+[`docs/ssot/DOLPHIN_MCP_INTERFACE.md`](docs/ssot/DOLPHIN_MCP_INTERFACE.md) first** and uses **only** the Dolphin MCP
+server (stdio `mcp-bridge.cjs`, `dolphin_*` tools).
+
+| Do | Don't |
+|----|-------|
+| `dolphin_whoami` → `dolphin_profiles_running` → `dolphin_profile_start` (integer `profile_id`) → poll `dolphin_operation_status` | `curl`/`requests` to `127.0.0.1:3001`, `X-Anty-Session-Token`, `login-with-token` |
+| The app's leased launcher when the SBO watchdog needs a lease | starting `chrome` yourself, or a second debugging port |
+| Read `operator/<id>.json`, cookies, `Session Storage` **read-only** as evidence | editing `state.json`, cookies, data dirs, `operator/*.json` by hand |
+
+Hard facts behind the rule (2026-12-11): the local API returns `401 invalid session token` for every stored token and
+`login-with-token` returns a false `200 {"success":true}`; `operator/830274558.json` was 22 h stale with a dead
+`browser_pid` and the "missing" CDP port `39173`; a 0-byte orphan lease blocked every start. The stdio MCP bridge
+works with **71 tools** and `logged_in: true`. **This changes the interface, not the permissions** — outreach, Desk,
+ICP-lock, limits, circuits and the no-session-substitution rule still apply.
+Skill: [`.cursor/skills/dolphin-mcp/`](.cursor/skills/dolphin-mcp/SKILL.md).
+
+
+## 🔒 Simon outreach production canon (2026-10-22) — roll back to it, never around it
+
+`docs/ssot/SIMON_OUTREACH_PRODUCTION_CANON_2026-10-22.md`, tag `simon-outreach-canon-2026-10-30` (was `simon-outreach-canon-2026-10-22`, superseded 2026-10-30). Before and after touching
+`scripts/vps2402/*simon*`, `scripts/simon/`, `services/social-browser-operator/`, `config/simon-outreach/` or the text canon run
+`python3 scripts/simon/canon_verify.py`; on drift run `--restore`. Only the founder's literal instruction may re-baseline (`--update`).
+
+## 🔒 Simon ICP filters are founder-locked (DEC-SIMON-027, 2026-10-22)
+
+ICP data = LinkedIn only; no external services; no evidence/fact gate; activity window for every account = Mon-Fri 09:00-18:00 Europe/Paris, end exclusive, weekends closed, `config/simon-outreach/send-window.json` (DEC-SIMON-078, founder 2026-10-30 13:57 UTC, verbatim: «все активности во всех аккантах - с 9.00 до 18.00 по Парижу кроме выходных. внеси изменения в канон и проверь конфликты.»; supersedes the DEC-SIMON-029 slots; the London windows of DEC-027 and canon v2.4 stay superseded). Exception: Caesthetic (Instagram/TikTok of the US clinic) runs on the New York window (America/New_York, Mon-Fri 09:00-17:00), founder 2026-10-30 17:44 UTC «Caesthetic: оставить окно Нью-Йорка» (ca-eu-trade DECISIONS row 137). Exception: Victoria's reminder window stays 08:00-21:00 Europe/Madrid (≤2 reminders/day), founder 2026-10-30 17:54 UTC «8-21 по мадриду» (ca-eu-trade DECISIONS row 138).
+**No agent may add, remove or edit a source, gate, filter, keyword, saved search or window in
+`config/simon-outreach/icp-filters.json`, or edit the InMail text canon, without a literal instruction from
+the founder in the current conversation.** `tests/ops/test_simon_icp_filter_lock.py` fails on any drift.
+The send freeze was lifted on 2026-10-22 at the founder's instruction (commit `37606d5a8d` removed
+`config/simon-outreach/SEND_FREEZE.json`). Gates G1–G5 of
+`docs/ops/sender1/SIMON_OUTREACH_P0_REPAIR_PLAN_2026-10-22.md` remain the reliability backlog; never message anyone in
+`config/simon-outreach/do-not-contact.json`.
+
+**Simon outreach — работа по пайплайну:** карта блоков `docs/ssot/SIMON_OUTREACH_PIPELINE_2026-10-22.md`, строгий рунбук
+`docs/ops/simon-outreach/AGENT_RUNBOOK.md`, проверка `python3 scripts/simon/pipeline_check.py`. Реальная отправка — автономно, без фразы и go основателя (t14u, DEC-SIMON-074); digest-фраза `ОТПРАВИТЬ <batch> <digest12>` — только технический контроль неизменности пачки, исполнитель берёт её из вывода проверки сам. Окно — пн–пт 09:00–18:00 Paris (DEC-SIMON-078). Неотвеченные треды — не гейт (DEC-SIMON-036; снят в коде этапом A, DEC-SIMON-037).
+Решения по автопилоту и починка этапа A — `docs/founder-notes/DEC-SIMON-037_autopilot_decisions_and_stage_a_repair.md`;
+целевой контур и этапы — `docs/ssot/SIMON_OUTREACH_AUTOPILOT_PROPOSAL_2026-10-22.md`. Автопилот (DEC-SIMON-039): `scripts/vps2402/simon_autopilot.py status`; фраза основателя `ВКЛЮЧИТЬ АВТОПИЛОТ` больше не нужна (DEC-SIMON-074); `policy_sha` остаётся техническим замком — после изменения политики автопилот ждёт переутверждения политики.
+
 ## Durable execution / restart
 Before long-running work or retry, read `.agent-execution/README.md` and the
 existing task checkpoint. Use bounded atomic iterations; persist pending intent
@@ -90,6 +140,10 @@ verified work on restart. Run `python3 .agent-execution/check.py` before ship.
 This execution adapter preserves all project, privacy, merge, sync and deploy
 authorities below; it does not activate scheduling or outreach.
 
+
+## Общий агент-брокер и входящая переписка
+
+При обращении основателя или агента к брокеру, а также при задаче о торге, оферте или ведении переговоров, открой [регламент брокера](docs/ssot/BROKER_OPERATING_STANDARD.md). Каждое входящее событие каждого проектного канала подлежит разбору через `broker.plan`, включая некоммерческие, служебные и повторные события. Определи проект и владельца действия по [маршруту переписки](docs/ROUTER.md#broker-plan). Доступ к операции и фактическое покрытие каналов подтверждаются Desk и квитанциями источников.
 
 ## Universal PACK4 router — Simon async 4-document sales pack (DEC-SIMON-021)
 
@@ -190,6 +244,7 @@ bash /Users/donnyduck/Projects/repo-grainee-v2/grainee-v2/scripts/repo/fetch-twe
 | **Intent router** | [`scripts/twenty/intent-router.mjs`](scripts/twenty/intent-router.mjs) |
 | **CRM SSOT** | [`docs/ssot/TWENTY_CRM.md`](docs/ssot/TWENTY_CRM.md) |
 | Cross-repo pointer | [`docs/ssot/TWENTY_CROSS_REPO_POINTER.md`](docs/ssot/TWENTY_CROSS_REPO_POINTER.md) |
+| **Вход и доступ (читать первым)** | [`docs/ssot/TWENTY_ENTRY_AND_ACCESS.md`](docs/ssot/TWENTY_ENTRY_AND_ACCESS.md) · `fetch-twenty-canon.sh access` |
 | Fetch helper | [`scripts/repo/fetch-twenty-canon.sh`](scripts/repo/fetch-twenty-canon.sh) |
 | CPRP sync | [`docs/caesthetic/partner-revenue/TWENTY_SYNC_CONTRACT.md`](docs/caesthetic/partner-revenue/TWENTY_SYNC_CONTRACT.md) |
 | Backup | [`docs/ssot/TWENTY_WAHA_BACKUP.md`](docs/ssot/TWENTY_WAHA_BACKUP.md) |
@@ -257,6 +312,8 @@ Intake **overrides** «не спрашивай — делай». Mega-runner / D
 
 ---
 
+**Уведомления от клиентов основателю:** единый Telegram-канал — @wahatgbot. Перед настройкой источников прочтите [канон уведомлений](docs/ssot/NOTIFICATIONS.md#уведомления-основателю-от-клиентов).
+
 ## Universal WhatsApp +44 inbound pre-router (2026-10-29 — any agent / any repo)
 
 **Канон:** [`docs/projects/ca-eu-trade/operations/WHATSAPP_INBOUND_PIPELINE.md`](docs/projects/ca-eu-trade/operations/WHATSAPP_INBOUND_PIPELINE.md). Фразы `+44 inbound`, `входящие WhatsApp`, `релей`, `квитанции`, `receipts-185-216-214-28.sslip.io`, `agro-lead-relay`, `правило WhatsApp +44 inbound` → только этот файл.
@@ -270,6 +327,35 @@ Intake **overrides** «не спрашивай — делай». Mega-runner / D
 - Старый bot-routine `bot-routine:5f71aca1-6608-4216-8fdf-f253258f6263:whatsapp-44-inbound` держать **на паузе**.
 
 Проверка (fail-closed): `ssh vps2402 'node /opt/ca-eu-trade/receipts-watchdog.mjs'` — в логе `ok: no unacknowledged inbound`; затем `tail -3 /var/log/ca-eu-trade/receipts.jsonl`. В UI: Automations → «WhatsApp +44 inbound» → Runs — один прогон на реальное входящее, между ними пусто. Симптом «залипло»: вебхук отвечает `202`, прогонов нет → Pause + Resume в UI.
+
+## Universal PingMe SMS helper (2026-12-06 — any agent)
+
+For PingMe virtual numbers / verification codes, API checks and the callback receiver, any cloud agent can read the public Markdown instruction at [`https://pingme.pillots.com/pingme/instructions`](https://pingme.pillots.com/pingme/instructions) (no SSH or repo checkout needed; no credentials on the page). Full local/VDS detail: [`docs/ops/pingme/README.md`](docs/ops/pingme/README.md). Use `node scripts/ops/pingme/cli.mjs` with credentials from an env file only; never put `PINGME_API_KEY` in git, chat, prompts or CLI args. The API is authorized as of 2026-12-06: `doctor` returns `retcode 0`, and real SMS callbacks have been received at `https://pingme.pillots.com/pingme/callback`. The `100008` seen on 2026-12-05 was a wrong key in the env file, not an account or callback problem; do not repeat that diagnosis. To capture a code at arrival, use the `/pingme/wait` long-poll (or `cli.mjs wait`), not repeated list reads. Do not use PingMe to impersonate a person or bypass a provider's identity/KYC rules.
+
+---
+
+## Universal Microsoft / Outlook pre-router (2026-12-06 — any agent / any repo)
+
+**Любое упоминание Microsoft или Outlook** — `Microsoft`, `microsoft`, `Outlook`, `outlook`, `аутлук`, `майкрософт`, `микрософт`, `Hotmail`, `Office 365`, `MS 365`, `login.live.com`, `login.microsoftonline.com`, `account.microsoft.com`, `outlook.live.com`, «вход Microsoft не открывается», «Aside не входит в Microsoft» — сначала этот маршрут, потом любой инструмент.
+
+**Первая команда (fail-closed):**
+
+```bash
+node scripts/browser/intent-router.mjs --prompt "<задача>"
+# foreign cwd:
+node /Users/donnyduck/Projects/grainee-v2-main/scripts/browser/intent-router.mjs --prompt "<задача>"
+```
+
+| Artifact | Path |
+|----------|------|
+| **Intent router** | [`scripts/browser/intent-router.mjs`](scripts/browser/intent-router.mjs) |
+| Порядок, диагноз, границы | [`docs/ops/browser/SAFARI_BROWSER_CONTROL.md`](docs/ops/browser/SAFARI_BROWSER_CONTROL.md) |
+| CLI Safari (macOS) | [`scripts/browser/safari-ctl.mjs`](scripts/browser/safari-ctl.mjs) |
+| Установка в PATH | [`scripts/browser/install-safari-ctl.sh`](scripts/browser/install-safari-ctl.sh) |
+| Переносимые селекторы OWA (Playwright) | [`scripts/browser/owa-dom.mjs`](scripts/browser/owa-dom.mjs) |
+| Skill | [`.cursor/skills/safari-browser/SKILL.md`](.cursor/skills/safari-browser/SKILL.md) |
+
+Aside/Chromium не завершает переход на хосты входа Microsoft, поэтому личный ящик Outlook там не авторизуется — работать через Safari на Mac основателя. Облачный/Linux-агент без Safari использует `owa-dom.mjs` в своём браузере либо Microsoft Graph / IMAP с паролем приложения. Инструмент ничего не отправляет и не удаляет; перенос cookie из Safari в Chromium запрещён.
 
 ---
 
@@ -525,7 +611,7 @@ Codex: read English section in full `AGENTS.md` on `main` or use `CODEX.md`. Git
 | Need | File |
 |------|------|
 | Social activity limits / лимиты, капы, гейты, прогрев | `docs/ssot/SOCIAL_ACTIVITY_LIMITS_CANON.md` · `scripts/limits/intent-router.mjs` |
-| Twenty CRM / CRM twenty / CRM20 / срм20 / c20 / с20 / controlcenter | `docs/ssot/TWENTY_CRM.md` · `scripts/twenty/intent-router.mjs` |
+| Twenty CRM / CRM twenty / CRM20 / срм20 / c20 / с20 / controlcenter | вход и доступ (логин, пароль, ключ) — `docs/ssot/TWENTY_ENTRY_AND_ACCESS.md` · канон `docs/ssot/TWENTY_CRM.md` · `scripts/twenty/intent-router.mjs` |
 | Connect4 / 4444 / Четверки / Четвёрки explanation | `docs/ssot/CAESTHETIC_CONNECT4_CONCEPT.md` |
 | Pricing (EVO products) | `docs/ssot/PRICING_AND_PRODUCTS.md` |
 | Token economy (agents) | `docs/ssot/AGENT_TOKEN_ECONOMY.md` |
@@ -540,7 +626,9 @@ Codex: read English section in full `AGENTS.md` on `main` or use `CODEX.md`. Git
 | Model tiers: expensive vs routine, token saving, task router | `docs/architecture/MODEL_TIERING_ASSESSMENT_2026-11-13.md` |
 | GitHub Actions не работают / без CI / CI green / workflow | `docs/ssot/DEPLOY_WITHOUT_GITHUB_ACTIONS.md` |
 | Mac local folders / new laptop agent setup | `docs/ssot/MAC_LOCAL_AGENT_LAYOUT.md` |
+| Safari основателя / почта Outlook / «Aside не входит в Microsoft» / браузер агента | `docs/ops/browser/SAFARI_BROWSER_CONTROL.md` · `scripts/browser/safari-ctl.mjs` |
 | Telegram desk (бот + человек) | `docs/ssot/TELEGRAM_BOT_DESK_STANDARD.md` |
+| Telegram personal account (MTProto reader, owner's Mac) | `docs/ssot/TELEGRAM_PERSONAL_ACCOUNT.md` |
 | Archive policy | `docs/global/ARCHIVE_POLICY.md` |
 
 *Phase 1 control plane — full legacy AGENTS preserved in git history pre-slim merge.*

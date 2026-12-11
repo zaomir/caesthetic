@@ -18,6 +18,8 @@ links_to:
   - docs/legal/raimov/clearances/BALAM_KG_LICENSING_COUNSEL_2026-08-13.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # RAIMOV_LEGAL_GATES — правовые шлюзы проекта Раимова
 
 ## Как пользоваться этим файлом

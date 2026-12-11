@@ -8,6 +8,8 @@ authority: DEC-838, amended by DEC-839, DEC-840 and founder-locked Format A prod
 supersedes: V3.1 voice/audio orchestration and corresponding synthetic presenter ownership only
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Reel System V3.3 — Daily Growth Note Video Pipeline
 
 ## 0. V3 FREEZE

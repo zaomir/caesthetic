@@ -15,6 +15,8 @@ links_to:
   - docs/projects/raimovdental/balam/BALAM_STAGE0_WEBSITE_TZ.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # BALAM Stage 0 — коммерческий детский бренд внутри Expert Dental
 
 ## 0. Канон

@@ -11,6 +11,8 @@ related:
   - docs/ssot/CAESTHETIC_EVIDENCE_BANK.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Remotion Evidence Resolver — proposed production contract
 
 ## 1. Status and authority boundary

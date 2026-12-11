@@ -20,7 +20,36 @@ links_to:
 
 # RAIM SMILE — lead routing and CRM contract
 
-## 1. Current binding
+## 0. Pivot override · 16.11.2026
+
+Master v3 и `docs/raimov/governance/RAIM_SMILE_PIVOT_2026-11-16.md` govern acquisition.
+Target: manual `PATIENT_SELECTED`, conditional preferred partner. До выбора
+selected/medical operator пусты; `expert_dental_studio` не default всех новых лидов.
+«Elite Dental» — owner-label, identity проверяется отдельно. Таблица ниже — прежний
+binding, не evidence нового launch. Номер/WhatsApp activation-unverified до проверки
+владельца, inbox, coverage, consent и synthetic readback; clinic inbox не становится
+автоматически собственным каналом платформы.
+
+Own commercial ledger: immutable lead_id → first touch → consent → selected operator
+→ accepted → booked → showed/no-show → earned → invoiced → collected/refunded.
+Поля: origin_country/city, treatment_country/city, route_type (local/regional/cross_border),
+tariff ID/currency, earned_amount, collected_amount, settled_at, dispute_reason,
+allocated costs. Контакты/consent — вне Git, доступ ограничен; settlement использует
+opaque ID и минимум данных. Это не копия medical record. Native CRM/Twenty — сначала,
+временный защищённый ручной ledger — по плану. CRM write ещё не подтверждён.
+
+### Платежи ИП и c20 — подготовленное расширение 16.11.2026
+
+[Платёжное подтверждение направления и поля Twenty](RAIM_SMILE_PAYMENTS_TWENTY_CONTRACT.md) и [typed manifest](RAIM_SMILE_PAYMENTS_TWENTY_MANIFEST.json) задают отдельные состояния оплаты, зачёта аванса, визита, финансирования и комиссии. Модель — единая программа RAIM SMILE с несколькими клиниками, без подбора личного кредита. Банковский webhook/выписка — дополнительный независимый источник, доступ к CRM клиники не требуется. Клинический аванс на ИП не является collected platform fee; неоплата через ИП не исключает пациента из учёта. Поля специфицированы, live metadata и sync не изменены; общие status/stage Twenty не переопределяются.
+
+### Более поздний контакт оператора
+
+Решение 14.09.2026: clinic phone/WhatsApp `+996 774 255 455`, source в canonical
+`configs/expert-dental/public-contact.json`. Старый `+996500700200` ниже — historical
+binding, не актуальный подтверждённый канал клиники или собственный inbox RAIM SMILE.
+Delivery/доступ проверяются отдельно; номер не меняется этим документом.
+
+## 1. Historical designated binding
 
 | Key | Canonical value |
 |---|---|
@@ -43,7 +72,7 @@ RAIM SMILE создаёт и квалифицирует маркетингово
 
 1. Каждая карточка получает immutable `lead_id` при первом сохранённом обращении.
 2. `brand_origin=raim_smile` сохраняется до финального commercial outcome и не заменяется именем клиники при handoff.
-3. `medical_operator_id` обязателен после operator acceptance. До выбора хранится `current_operator_id=expert_dental_studio` только для current designated mode.
+3. `medical_operator_id` обязателен после operator acceptance. До выбора operator ID пуст в новом пилоте; старый default относится только к историческому designated mode.
 4. История `medical_operator_id` и routing events append-only; operator change не переписывает прошлое.
 5. UTM/source данные записываются при первом касании; последующие касания могут добавлять `last_touch_*`, но не перезаписывают first-touch.
 6. Дубликаты связываются с исходной карточкой; новый `lead_id` для одного и того же обращения не создаётся без документированной причины.
@@ -59,7 +88,7 @@ RAIM SMILE создаёт и квалифицирует маркетингово
 | `brand_origin` | required; fixed `raim_smile` |
 | `market_country`, `market_city` | required before operator selection |
 | `routing_mode` | DESIGNATED_OPERATOR / QUALIFIED_ROTATION / QUALIFIED_MARKETPLACE / PATIENT_SELECTED |
-| `current_operator_id` | default `expert_dental_studio` in current Bishkek mode |
+| `current_operator_id` | empty until selection in pivot pilot; old default historical only |
 | `selected_operator_id` | required before identifiable transfer |
 | `selection_basis` | designated / patient_choice / rotation / capacity / highest_qualified_bid / manual_exception |
 | `operator_pool_version` | required in multi-operator modes |

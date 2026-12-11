@@ -7,6 +7,8 @@ updated: 2026-09-10
 scope: all CAESTHETIC cases, reports, offers and hosted manager-review pages
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC — доступ к кейсам и отчётам
 
 ## Каноническое решение

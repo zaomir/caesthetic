@@ -6,6 +6,8 @@ updated: 2026-08-26
 authority: DEC-834 extension, amended by DEC-840, DEC-854
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Daily Growth Note Automation Layer
 
 **Implementation and agent answers:** `docs/ssot/CAESTHETIC_REEL_AUTOMATION.md`

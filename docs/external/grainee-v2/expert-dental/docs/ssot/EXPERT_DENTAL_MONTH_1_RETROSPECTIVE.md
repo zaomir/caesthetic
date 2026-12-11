@@ -10,6 +10,8 @@ historical_plan: docs/ssot/EXPERT_DENTAL_MONTH_1_PLAN_AND_REPORTS.md
 parent: docs/ssot/CAESTHETIC.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental Month 1 — retrospective and future Sprint canon
 
 ## 0. Authority boundary

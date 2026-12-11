@@ -10,6 +10,8 @@ decision: docs/founder-notes/DEC-864_atabek-whole-person-brand-platform.md
 runtime_change: false
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # RAIMOV WHOLE PERSON — Personal Brand SSOT
 
 ## 1. Master identity

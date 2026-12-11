@@ -24,6 +24,8 @@ links_to:
   - docs/raimov/operations/expert-dental/reputation/POST_VISIT_FEEDBACK_LOOP.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental — система мотивации пациентов
 
 ## Публичное имя — решение владельца 2026-09-07

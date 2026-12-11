@@ -14,6 +14,8 @@ links_to:
   - docs/raimov/patient-funnel/RAIM_SMILE_LEAD_ROUTING_CRM_CONTRACT.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # EXPERT DENTAL / RAIM SMILE — OMNICHANNEL COMMUNICATIONS SSOT
 
 ## 0. Decision summary

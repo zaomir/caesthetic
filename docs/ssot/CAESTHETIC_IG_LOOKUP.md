@@ -14,6 +14,8 @@ related:
   - docs/ssot/EF_PLACEMENT.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Instagram lookup — ManyChat data contract
 
 ## Live API

@@ -20,6 +20,8 @@ links_to:
   - docs/ssot/RAIMOV_LEGAL_GATES.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental — бумажный маршрут PAPER-0.2
 
 ## Редакция оферты 09.09.2026 — ED-OFFER-1.1

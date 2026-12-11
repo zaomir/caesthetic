@@ -17,6 +17,8 @@ runtime_root: site-raimovdental/
 runtime_change: false
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental — Patient Conversion & Continuity Implementation
 
 ## 0. Назначение и authority

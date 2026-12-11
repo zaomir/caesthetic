@@ -5,6 +5,8 @@ created: 2026-08-16
 authority: DEC-834
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Asset Worker — Dropbox → VDS renderer → Huck
 
 **Runner:** `scripts/caesthetic/asset-worker/worker.mjs`  

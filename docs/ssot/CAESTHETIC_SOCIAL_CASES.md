@@ -15,6 +15,8 @@ related:
   - docs/caesthetic/social-cases/ARTIFACTS.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Social Cases — «Истории кейса»
 
 ## Authority and routing

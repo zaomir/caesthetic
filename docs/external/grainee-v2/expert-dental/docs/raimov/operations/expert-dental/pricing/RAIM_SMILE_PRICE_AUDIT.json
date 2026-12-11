@@ -4,7 +4,7 @@
   "operator": "Expert Dental Studio",
   "source": "docs/raimov/operations/expert-dental/pricing/PRICE_CATALOG.json",
   "catalogRevision": "2026-08-29",
-  "catalogSha256": "6b908ce194da77ebea939affab94ae63d1e59f4a8e1b48b657d0cc244410d956",
+  "catalogSha256": "9575440e2a034edb7ed5aaf29669a1d3614a4188d23812c15e795183d51dfd0f",
   "counts": {
     "catalogRows": 96,
     "publishedAmounts": 93,
@@ -1559,126 +1559,5 @@
       }
     ]
   },
-  "referenceFiles": [
-    {
-      "path": "docs/audits/raimovdental-workspace/I7_3_PRICE_FEAR_LAST_RUN.md",
-      "sha256": "1f58f15f143124939f5079ea01bba178bb586c668ec6447dd790296808e8a71e"
-    },
-    {
-      "path": "docs/projects/raimovdental/tilda/PRICE_SECTION_TILDA_AI_PROMPT.md",
-      "sha256": "55db542fa7fc249e22a52e7de7268bf453814f8fb40fb38c1e8b32bc09fcac9c"
-    },
-    {
-      "path": "docs/projects/raimovdental/tilda/price-table-zero-block.html",
-      "sha256": "d89a4268bba6a32dba56839083efe7eb4247b6f549c17b083ddc259cbc05e54e"
-    },
-    {
-      "path": "docs/raimov/operations/expert-dental/membership/smilecare12-product.contract.json",
-      "sha256": "d849ba9d087b33064c16e7d31930005f2dd994e99f3517fbbd084fca076bbdd3"
-    },
-    {
-      "path": "docs/raimov/operations/expert-dental/pricing/MARKETING_FAQ_PRICE_WORKBOOK.json",
-      "sha256": "289fb9cebd66fdc7224bcf2a67fc6b3485b27b64a873978ecc25aa452eecb0a0"
-    },
-    {
-      "path": "docs/raimov/operations/expert-dental/pricing/MARKETING_FAQ_PRICE_WORKBOOK.md",
-      "sha256": "8a907e69b23a1d2609fd9188a4ddb702a489569463f86e9edf98045bbd01792d"
-    },
-    {
-      "path": "docs/raimov/operations/expert-dental/pricing/PRICE_CATALOG.json",
-      "sha256": "6b908ce194da77ebea939affab94ae63d1e59f4a8e1b48b657d0cc244410d956"
-    },
-    {
-      "path": "docs/raimov/operations/expert-dental/pricing/PRICE_TABLE.md",
-      "sha256": "a85371b7c9b4f7b4072b118c0412b26a9819dbcd11a00761e3f25879015a78ae"
-    },
-    {
-      "path": "docs/raimov/operations/expert-dental/pricing/QUESTIONS_FOR_ATABEK_ASSISTANT_2026-08-05.md",
-      "sha256": "e4473fba9ebe628b9e98df2f3963cfc2a7bd241e1d80954522d109f210223984"
-    },
-    {
-      "path": "docs/raimov/operations/expert-dental/pricing/README.md",
-      "sha256": "9b35162f42033b21bae6e7a4096ea02a6e394db7c29e0ae702eabdb5be835de6"
-    },
-    {
-      "path": "docs/raimov/patient-funnel/RAIM_SMILE_SECOND_OPINION_PRODUCT.md",
-      "sha256": "c1838394df56d7b71d29e511f145d74b54906757e7b93f836e74f10c74c62028"
-    },
-    {
-      "path": "docs/raimov/release/PRICING_BUILD_REQUEST.json",
-      "sha256": "0834209782d555eb812f8570bc1314e25bb56d2204d11b5075938afb785f3b9b"
-    },
-    {
-      "path": "docs/raimov/release/RAIM_SMILE_PRICING_RELEASE_2026-09-06.json",
-      "sha256": "61735396c574268c143ed6368765acccbf856debfdeaea42d8624c8607649235"
-    },
-    {
-      "path": "docs/raimov/release/RAIM_SMILE_PRICING_RELEASE_2026-09-06.md",
-      "sha256": "5c77f2621b8a99211eb7c001e38a9a22593d439cb71bfa6f06648ed7fbc8410b"
-    },
-    {
-      "path": "scripts/raimov/build-raim-smile-prices.mjs",
-      "sha256": "9c7ef2b3bf936a1d22addc29a0b4d1b0272be4e3ebaadc6a0e2a25efc6aa9429"
-    },
-    {
-      "path": "scripts/raimov/install-pricing-hook.mjs",
-      "sha256": "abbc48c54945fedb82a47dbd5d3bbb5e6def2f2d80b492bea9a0666af430953d"
-    },
-    {
-      "path": "scripts/raimov/raim-smile-prices-intro.mjs",
-      "sha256": "cf5222aedc795babb9ce852566fa6e515de4a6b95960481ce25cef7fa0e25b7b"
-    },
-    {
-      "path": "scripts/raimov/raim-smile-pricing-nav.mjs",
-      "sha256": "950c09e5e61ebceb958eb8400131bdde23cfaa177ec8ed2951b70ba445cdaa30"
-    },
-    {
-      "path": "scripts/raimov/sync-price-table.mjs",
-      "sha256": "9353f56e408611dc02ba1ede141f71fe319806d3ea706ba3a60909170f6a5048"
-    },
-    {
-      "path": "scripts/raimov/verify-raim-smile-pricing-release.mjs",
-      "sha256": "5651e42ad102644292b3eeb70fea18dfc6dad1cc4cfef0d6505c9b777d9be361"
-    },
-    {
-      "path": "site-raimovdental/docs/website-studio/site-raimovdental-raim-smile-prices.md",
-      "sha256": "d6e2937b20978b99d9d91330117478d0901257f75516bec4a55a1e86e1f4be71"
-    },
-    {
-      "path": "site-raimovdental/raim-smile/assets/prices-public.json",
-      "sha256": "4b432283aeb1bf0268f9d2aa40d8963c28267863a653b3799c72277e88f90811"
-    },
-    {
-      "path": "site-raimovdental/raim-smile/faq/index.html",
-      "sha256": "c3fa4f89382aaf9b65bf93c6d2c08cfc6a2efba68d030af4b8ca7b0816560f58"
-    },
-    {
-      "path": "site-raimovdental/raim-smile/prices/index.html",
-      "sha256": "ddd21ccdd9c17b239fa7009a63d3fbe8f11fd87d797f218084aa5acd86da9a3f"
-    },
-    {
-      "path": "site-raimovdental/raim-smile/second-opinion/index.html",
-      "sha256": "5d9a9548eeb65a820120780a36340065dfd9ecda2bd7cd0f0937dce9fd20d0ff"
-    },
-    {
-      "path": "site-raimovdental/src/data/faq.en.json",
-      "sha256": "f5a6f98488926fc3290b0530677753b6888b1c4eb2781734d1dbff22276f1ffa"
-    },
-    {
-      "path": "site-raimovdental/src/data/faq.ru.json",
-      "sha256": "f024be3356dcc6b0d9bd409dbad045549d5f88660d2ec0b6f0ffd9058bb604b5"
-    },
-    {
-      "path": "tests/raimovdental/raim-smile-prices.browser.mjs",
-      "sha256": "fef13e521f8455dfd6f8b7485193b472f620b197cac5642b6330e88363bd75f0"
-    },
-    {
-      "path": "tests/raimovdental/raim-smile-prices.test.mjs",
-      "sha256": "e3cc7926747cd4c6c529e79fed1a8d503dbc0bf0e7a70b958f52159ce85a7810"
-    },
-    {
-      "path": "tests/raimovdental/smilecare12-product-contract.test.mjs",
-      "sha256": "8f7052e624fb9ffa284d8f4959b2c95cf12973fd750bf6beccee9aa666764e58"
-    }
-  ]
+  "referenceFiles": []
 }

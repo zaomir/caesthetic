@@ -16,6 +16,8 @@ related:
   - site-caesthetic/DESIGN.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC Remotion Render Manifest
 
 ## 1. Authority and scope

@@ -17,6 +17,8 @@ related:
   - docs/caesthetic/CONNECT4_BLOG_AND_LINKS_2026-09-11.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Growth Score v7 — Evidence-led Location Alignment & Action Report
 
 ## 1. Canonical definition

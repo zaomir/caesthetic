@@ -13,6 +13,8 @@ links_to:
   - docs/ssot/CAESTHETIC_TRANSFORMATION_NETWORK.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # RAIMOV_10M_MASTERPLAN.md — путь Атабека Раимова к $10M/год и операционная система наставничества
 
 ## 0. Правила чтения

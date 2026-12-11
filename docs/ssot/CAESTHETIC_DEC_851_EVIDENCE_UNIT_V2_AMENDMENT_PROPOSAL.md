@@ -17,6 +17,8 @@ related:
   - scripts/caesthetic/evidence/drafts/evidence-unit-v2.schema.draft.json
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # DEC-851 Evidence Unit v2 — founder approval packet
 
 ## 1. Decision boundary

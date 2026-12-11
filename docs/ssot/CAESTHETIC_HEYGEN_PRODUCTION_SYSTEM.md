@@ -7,6 +7,8 @@ scope: HeyGen avatar and capability-gated reserve motion/lip-sync workflow
 parent: docs/ssot/CAESTHETIC.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # CAESTHETIC HeyGen Production System
 
 ## 1. Purpose

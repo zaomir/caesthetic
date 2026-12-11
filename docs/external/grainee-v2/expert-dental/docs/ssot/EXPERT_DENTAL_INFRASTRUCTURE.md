@@ -17,6 +17,8 @@ links_to:
   - docs/legal/raimov/expert-dental/e-signing/GO_LIVE_OPEN_GATES_2026-08-29.md
 ---
 
+Сначала прочти ПРАВИЛО №1: docs/ssot/RULE_1.md
+
 # Expert Dental — infrastructure and CRM SSOT
 
 This document is the single cross-system source of truth for the clinic's CRM, telephony, administrator prompts, electronic signing, evidence storage, privacy gates and pilot rollout.
