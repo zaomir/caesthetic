@@ -78,6 +78,8 @@ For a missing repeatable operation, Desk owns the original request until a share
 
 ## Server access (2026-11-15)
 
+**Карта инфраструктуры и границы доступа:** [`docs/ssot/SERVER_INFRASTRUCTURE_AND_AGENT_ACCESS.md`](docs/ssot/SERVER_INFRASTRUCTURE_AND_AGENT_ACCESS.md) — что за машины, что на них крутится, каким каналом ходить (SSH/Tailscale, MCP `https://mcp.evo.do/mcp`, Agent API Bridge, вебхуки) и что запрещено. Читать перед любой серверной задачей.
+
 Use the shared MCP server `vds2402-http`. In a configured Cloud environment,
 `/home/agent/bin/vds-exec` is the shell fallback; verify it exists before relying on it.
 ChatGPT's VDS2402 Server plugin is a separate route, not proof of Cloud environment setup.
