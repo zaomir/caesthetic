@@ -384,7 +384,7 @@
     "scripts/raimov/deploy-expert-esign-test.sh": "df0cc014edf25cc1c8a5bd3b7f3ea5ec303c68f44031b71ca4e514898857cf93"
   },
   "schema": "caesthetic.expert-dental-hybrid-mirror.v2",
-  "source_sha": "6f9f9f93e7ce582a532f4e8ffa83a0f7af8f93c4",
+  "source_sha": "861ae3c32a2ead1616ae1123dcc37d9c88ccfd61",
   "writeback": {
     "allowed_trees": [
       "docs/projects/healthcare-ecosystem",
