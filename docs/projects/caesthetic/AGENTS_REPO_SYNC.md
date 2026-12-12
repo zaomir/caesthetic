@@ -1,9 +1,9 @@
 # Agents repo sync marker
 
 - **Mode:** bidirectional (DEC-829)
-- **Grainee SHA (pre-commit):** `38f80e8781d9b79b725ab375706a9486d26af9d0`
-- **Satellite SHA (pre-commit):** `8bacbe63c786911a9b98fcde8ac25032b6e88757`
-- **Synced at (UTC):** 2026-12-12T08:04:57Z
+- **Grainee SHA (pre-commit):** `5c0c999cf31e93888fd6f7216ea0e594e1114e57`
+- **Satellite SHA (pre-commit):** `302961bd0b700839505eebe21c3da4aa489af3ac`
+- **Synced at (UTC):** 2026-12-12T08:13:56Z
 - **Script:** `scripts/caesthetic/sync-agents-bidirectional.sh`
 - **Summary:** g2s=0 s2g=0 conflicts=0 expert_mirror_changed=0 expert_writeback=0 expert_writeback_removed=0
 
