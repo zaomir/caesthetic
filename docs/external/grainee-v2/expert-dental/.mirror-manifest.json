@@ -4,7 +4,7 @@
   "files": {
     ".github/workflows/deploy-expert-esign-test.yml": "a54c48921b9dd8b47976d91444a1758f1ad2324a2dada0562ee6623dc9479584",
     ".github/workflows/record-expert-esign-deploy.yml": "c6995a68c800b3cdda645903520a7219e5e5e1689c58c365a61048f46c04e891",
-    "AGENTS.md": "2de9eef950de20d058f24f34e61e7e9da5e64a1c95bc1e125ff08d5eb03a9f71",
+    "AGENTS.md": "1fdc62d7ead67e563bcab81ace045894db97dc74d21d1af644e6ae104ef72a51",
     "START.md": "7e0fa31341fd880ecb5c04338d58e5afc6b1ebc031ece526a72ff1732a042068",
     "agents/manifests/healthcare-ecosystem.yaml": "caa0ce20e6ea5e28458cbfae2546badfdc4a2436d4eecb5e7195d3a732a6c666",
     "agents/manifests/raimovdental.yaml": "31ed4fa95950bc5ba924f15a36b34f841424185defc294ff72eeb32f8e2f21bd",
@@ -384,7 +384,7 @@
     "scripts/raimov/deploy-expert-esign-test.sh": "df0cc014edf25cc1c8a5bd3b7f3ea5ec303c68f44031b71ca4e514898857cf93"
   },
   "schema": "caesthetic.expert-dental-hybrid-mirror.v2",
-  "source_sha": "bb6b45e2e169a267d3e022c282bbc3b695c7aa82",
+  "source_sha": "a27930a10de59964be5c122797d5f9ea6490a145",
   "writeback": {
     "allowed_trees": [
       "docs/projects/healthcare-ecosystem",
