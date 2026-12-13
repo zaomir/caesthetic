@@ -200,3 +200,18 @@ Or open this repo folder alone in Cursor Desktop.
 1. Cursor → Cloud Agents → Environment for **`zaomir/caesthetic`**
 2. Start agent chats on project **caesthetic** (not grainee-v2)
 3. Setup guide: `docs/projects/caesthetic/CURSOR_AGENTS_SETUP.md`
+
+<!-- BEGIN dsh-orchestrator policy (managed by adopt.sh; do not edit inside this block) -->
+## Orchestration: DSH + Local LLM + Antigravity
+
+- **Playbook:** `~/Projects/infrastructure/orchestrator` (repo `zaomir/dsh-orchestrator`, private). DSH tools: `mcp__orchestrator__local_ask`, `antigravity_run`, `antigravity_followup`, `antigravity_review`, `antigravity_models`, `orchestrator_status`.
+- **Lane order:** deterministic shell/git/tests → `local_ask` (free local text) → `antigravity_run` (code and UI) → DSH (judgment, acceptance, integration). Do not use a model where a command suffices.
+- **Task Packet:** every delegated task gets `.orch/tasks/<id>/brief.md` from `.orch/templates/task-packet.md` (installed by `adopt.sh`; fallback: `~/Projects/infrastructure/orchestrator/templates/task-packet.md`). One brief = one executor = one bounded result; the executor does not see the chat.
+- **Context firewall:** DSH does not read whole logs/files. Compress with `local_ask`, read `git diff --stat` and the tail of tests, open files only by line range.
+- **Acceptance:** `DONE` is a claim. DSH runs tests/lint/build (G1) and reviews the diff (G2); L2+ gets independent review (G3). Batch all remarks into ONE `antigravity_followup`; maximum two rounds.
+- **Smart escalation (R2/R3):** for security, money, irreversible actions, production migrations, architecture, or two failed cheap attempts, run `antigravity_review` before merge/deploy — default `claude-sonnet-5-5-high`, `claude-opus-5-5-high` for critical. Max two smart calls per task including follow-ups and a re-review (R1 `hydrogen-high` also counts); different model family from the executor where possible; log `risk` and the verdict in `.orch/ledger.jsonl`.
+- **Limits:** lower the AGY model tier → switch family (Gemini → Claude) → DSH takes the reasoning while local/shell take the mechanics. Never repeat an unchanged failed call.
+- **Ownership:** one writer per file set; parallel work in separate worktrees; checkpoint `.orch/tasks/<id>/result.md` and `.orch/ledger.jsonl`.
+- **Security:** no secrets in briefs; Antigravity runs with full permissions only inside project directories, never `/` or `$HOME`.
+<!-- END dsh-orchestrator policy -->
+

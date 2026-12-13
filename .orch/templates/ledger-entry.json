@@ -1,0 +1,16 @@
+{
+  "ts": "2026-01-01T12:00:00Z",
+  "task": "T-001",
+  "lane": "antigravity",
+  "model": "gemini-4-carbon-medium",
+  "status": "SUCCESS",
+  "duration_s": 42.5,
+  "tokens_in": 13472,
+  "tokens_out": 405,
+  "accepted": true,
+  "rework": 0,
+  "risk": "R1",
+  "escalated": false,
+  "verdict": "",
+  "notes": "one follow-up for test naming; tests green after it"
+}
