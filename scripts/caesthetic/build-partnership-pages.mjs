@@ -3,7 +3,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { pivotPage, publicRoleCopy } from '../raimov/raim-smile-leadgen.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const source = path.join(root, 'scripts/caesthetic/partnerships');
 const copy = {
@@ -98,17 +97,10 @@ function central(lang) {
 </form></div></section></main>
 <footer class="cae-footer"><div class="cae-wrap cpp-footer"><p>${c.footer}</p><p>© 2026 CAESTHETIC</p><a href="/legal/privacy/">${c.privacyLink}</a></div></footer></body></html>\n`;
 }
-function raim() {
- const page=pivotPage('/partners/',{});
- const hero=`<section class="page-hero partners-hero">${fs.readFileSync(path.join(source,'raim-hero.html'),'utf8')}<div class="hero-shade"></div><div class="hero-copy shell"><p class="kicker light">${page.eyebrow}</p><h1>${page.h1}</h1><p>${page.lead}</p><a class="button inverse" href="#request">Запросить программу</a></div></section>`;
- return publicRoleCopy(fs.readFileSync(path.join(source,'raim-shell.html'),'utf8').replace('{{CONTENT}}',hero+page.body).trimEnd()+'\n');
-}
 
-import {linkPilotBenefits} from '../raimov/patient-benefits/build-public.mjs';
-import {decorateLegacyHtml} from '../raimov/international-site/build-public.mjs';
-import {normalizeNav} from '../raimov/raim-smile-pricing-nav.mjs';
 export function buildPartnershipPages({raimOnly=false, check=false}={}) {
- const entries=[['site-raimovdental/raim-smile/partners/index.html',normalizeNav(decorateLegacyHtml(linkPilotBenefits(raim(),'partners'),'/partners/',root),'/partners/')]];
+ // The RAIM SMILE partners page is generated in the dental repository.
+ const entries=[];
  if(!raimOnly) for(const lang of ['ru','en']) entries.push([`site-caesthetic${href(lang)}index.html`,central(lang)]);
  for(const [file,content] of entries){const p=path.join(root,file);if(check){if(!fs.existsSync(p)||fs.readFileSync(p,'utf8')!==content)throw Error(`Generated partnership page drift: ${file}`);}else{fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,content);}}
  return entries.map(([file])=>file);

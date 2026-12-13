@@ -31,7 +31,6 @@ async function serve(folder,origin){
  });await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));servers.push(server);return `http://127.0.0.1:${server.address().port}`;
 }
 const cae=live?'https://caesthetic.com':await serve('site-caesthetic','https://caesthetic.com');
-const raim=live?'https://raimsmile.com':await serve('site-raimovdental/raim-smile','https://raimsmile.com');
 let browser;
 try{
  browser=await chromium.launch({headless:true,...(process.env.CPP_CHROMIUM_PATH?{executablePath:process.env.CPP_CHROMIUM_PATH,args:['--no-sandbox']}: {})});

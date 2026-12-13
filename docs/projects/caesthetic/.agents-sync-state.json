@@ -771,7 +771,7 @@
     "scripts/caesthetic/build-ent-english-v6.py": "11007e2d54969d58e62160bd8f95b74249af727c27dcae17c1ded5fbe81b7c96",
     "scripts/caesthetic/build-ent-review-v6.mjs": "8628984af0b081930716628bd69ed67f8280b396d37528417c9e8b6c747e308a",
     "scripts/caesthetic/build-nohy-v-ruky-growth-score.mjs": "de7d86bbc0da2bcc7caf4c7df78b3f6dd2ecf71ac945dcbc7473cbca27a34eb5",
-    "scripts/caesthetic/build-partnership-pages.mjs": "b46feceb07a351e6166b7e035a2aa369a2be83506dcb00c80d1c0bb0ccde99af",
+    "scripts/caesthetic/build-partnership-pages.mjs": "2d6c6b0a71708e28b1a74071fe9d2d393788a43cb130c2f19e0a24996452be60",
     "scripts/caesthetic/build-prestige-growth-score-pilot.mjs": "4159a5e9aaedea1322aeea27d6529c53da724bbd239ba63657e61011562e3c13",
     "scripts/caesthetic/build-report-presentation-templates.mjs": "82cec37e68644ebd299f980c37ae9a552d13a15caa04a4e583b5c4445da008c9",
     "scripts/caesthetic/build-report-presentations.mjs": "aade712446c135db9003f7804b5114695d60eed374cc97024770d9e724b5d581",
@@ -824,7 +824,6 @@
     "scripts/caesthetic/evidence/new-unit.mjs": "8e0e63b72aee1b6eacee9bacc12e02dbce291d6ebdf0358db905721ff4d86da3",
     "scripts/caesthetic/evidence/resolve-account.py": "90302a0eab56e3cf0fe9f4d059fcfdc71905da205974ed763fc0cf28a2c46e98",
     "scripts/caesthetic/evidence/schema.mjs": "d86745e2209990534a6c3628eeee2ce4a2dcd0b207d80625f1c95022f623836c",
-    "scripts/caesthetic/expert_dental_mirror.py": "e30aced18aa2cd28fc8e7443e26dcfce674a9e41543874b95b48e42ee0606c1f",
     "scripts/caesthetic/growth-economics-adapters.mjs": "f6b934385f7236939bfc81c27bbe2bcf5bda3a29d8921b690cb6a39966ec24dd",
     "scripts/caesthetic/growth-economics-engine.mjs": "11b7570b4f11c449a2257e31b32735b8cb8144189bd1f17e3c0441a1e1187ddb",
     "scripts/caesthetic/growth-preview-production-smoke.mjs": "d55a1ef6043ac2f0153415e21ecccb89f00152405b8a132945c8cd166f7ce865",
@@ -891,7 +890,7 @@
     "scripts/caesthetic/partner-revenue/build-pages.py": "b1c175758d853ac669bc05244a266a6bdeefcde23189ae1b8466b15363176404",
     "scripts/caesthetic/partner-revenue/local-server.mjs": "4f3a6921bd86a7e064c8e87885d1506150d86dbe03ab73c8587cfb58a4dbf780",
     "scripts/caesthetic/partner-revenue/runtime-secrets.py": "fb4445ae0705e36cb9648da096480bde7166ef1d749db55268615fec3a23ad01",
-    "scripts/caesthetic/partnerships-browser-qa.mjs": "05c48f73350050909a0d49bf5d82c59bc136fde4bfcc67a639d1b389bf39cea5",
+    "scripts/caesthetic/partnerships-browser-qa.mjs": "6846800e17030fef8b0bb613a1c1f38c29b224bbd522b478ed33ccb57c9b7694",
     "scripts/caesthetic/partnerships-production-smoke.mjs": "9b46a7860b6f78f1f572ff7ebfb6c82421ed5dd0ad4bdaa3b2c16a6e5af80adc",
     "scripts/caesthetic/partnerships/raim-hero.html": "eee0f268811fa16489948530dcca51a40eee5a2be9b4a853be0117e110e6c847",
     "scripts/caesthetic/partnerships/raim-shell.html": "83e46fde964758b29a3d0c25079b0129f0398343b238a2fe77d7df72847c6690",
@@ -1409,6 +1408,6 @@
     "tests/caesthetic/wise-send.test.mjs": "a0284270e5b2be8298e10fa1f71777b73e669391b6fed9617ee4bb1dc387a37d"
   },
   "policy": "bidirectional_hash_lww_protected_grainee",
-  "updated_at_utc": "2026-12-13T21:01:47Z",
+  "updated_at_utc": "2026-12-13T21:06:45Z",
   "version": 1
 }
