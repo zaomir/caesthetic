@@ -106,7 +106,7 @@
     "docs/ssot/RAIMOV_WHOLE_PERSON_BRAND.md": "986770b32fd2847e5eeeb4f12646584c3bd8e963541346c1984a12a927c82594"
   },
   "schema": "caesthetic.expert-dental-hybrid-mirror.v2",
-  "source_sha": "f2099f0bd4a23370ba39068a718039d44793583b",
+  "source_sha": "224aeee00c50381c9da088a2d7e30c71865dbb86",
   "writeback": {
     "allowed_trees": [
       "docs/projects/healthcare-ecosystem",
