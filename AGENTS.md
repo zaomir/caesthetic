@@ -1,5 +1,7 @@
 # AGENTS.md — caesthetic Cursor Agents satellite
 
+> **Google Workspace (Gmail, Admin SDK, Drive, Docs, Calendar) — SSOT для любого агента:** `docs/ssot/GOOGLE_WORKSPACE_ENGINE.md` в `zaomir/grainee-v2` (локально `~/Projects/grainee/docs/ssot/GOOGLE_WORKSPACE_ENGINE.md`; VDS `ssh vps2402 'cat /var/www/grainee-v2/docs/ssot/GOOGLE_WORKSPACE_ENGINE.md'`; из облака/любого репо `gh api repos/zaomir/grainee-v2/contents/docs/ssot/GOOGLE_WORKSPACE_ENGINE.md --jq .content | base64 --decode`). Кросс-репо указатель: `docs/ssot/GOOGLE_WORKSPACE_CROSS_REPO_POINTER.md` там же. Читать до любой работы с доменом, ящиком, Gmail, Admin SDK, DWD, DKIM/SPF/DMARC, Drive/Docs/Sheets/Calendar. Доступ: сервис-аккаунт `id-evo@blissful-bonsai-485617-s0.iam.gserviceaccount.com` (Client ID `104216074659092579558`), ключ `/etc/evo/google_service_account.json` на `vps2402`; DWD 28 скоупов в двух тенантах — админы `ceo@fcbioo.ru` (тенант 1, primary `steit.cc`) и `aleksandr@khairullaev.ru` (тенант 2).
+
 <!-- durable-agent-execution:v1 -->
 ## Durable execution / restart
 Before long-running work or retry, read `.agent-execution/README.md` and the
